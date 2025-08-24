@@ -1,0 +1,350 @@
+2025-08-23T09:00:00.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=e2ea6bd189bb4307 trace_id=795a1a223d69496c959947902ee6ae42 msg="login success" ip=10.1.167.175
+2025-08-23T09:00:08.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=1d7cab6a6bac4b04 trace_id=7a089a213e084497b873a6fd29049228 msg="invalid password" ip=10.1.155.210
+2025-08-23T09:00:17.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=c5a2685ee2114baa trace_id=abe4c025f65340b09959ab90ded729ca msg="invalid password" ip=10.1.202.251
+2025-08-23T09:00:24.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=02d5326123e64fdf trace_id=3ac36f706d304d0ab5cf1a665159b14f msg="login success" ip=10.1.91.132
+2025-08-23T09:00:30.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=82e259dc99924f56 trace_id=f783c52357fe4c0083641b47b62e8195 msg="OIDC provider timeout" ip=10.1.171.160
+2025-08-23T09:00:37.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=984d64d1d2d649a4 trace_id=bda67940161c45d7a116ffaef258c47c msg="RateLimitExceeded: too many login attempts" ip=10.1.66.13
+2025-08-23T09:00:44.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=1aa61f20056644c8 trace_id=2a4182dd7c5646b7b20ef684f29a08dd msg="OIDC provider timeout" ip=10.1.220.55
+2025-08-23T09:00:49.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=72114802958e41fc trace_id=2baf02c3119e4fa1ae1d8b0a6a8f194a msg="RateLimitExceeded: too many login attempts" ip=10.1.192.30
+2025-08-23T09:00:56.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=e0d1db9b53564474 trace_id=8b421516c8224d34b3d62d0b68e8e3ae msg="OIDC provider timeout" ip=10.1.6.135
+2025-08-23T09:01:03.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=4dc1917201034c4c trace_id=6d1d144020514870867764ff9ba68ffb msg="login success" ip=10.1.89.5
+2025-08-23T09:01:12.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=e3239a33086b4289 trace_id=4f3f016bf5294f69a5427ca320f19920 msg="RateLimitExceeded: too many login attempts" ip=10.1.192.28
+2025-08-23T09:01:19.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=2929b00ab95d47a5 trace_id=d35c0c0fe0f94d1caf29eebdcfaac107 msg="JWT expired" ip=10.1.47.129
+2025-08-23T09:01:25.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=2abc327404344221 trace_id=a6a02e719d8e4c4b9a0317fee818d5af msg="OIDC provider timeout" ip=10.1.217.65
+2025-08-23T09:01:32.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=b7e6edb1e52345ff trace_id=18a6ea32c45745dcada13a327a86a0d6 msg="login success" ip=10.1.178.253
+2025-08-23T09:01:41.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=93ad76fe504b4d05 trace_id=f86b04496be247beaee9a51d5dffe1b2 msg="invalid password" ip=10.1.30.250
+2025-08-23T09:01:46.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=8b914b9ee5eb4365 trace_id=ff20a016eb1e44db84d7ae4936dda8d6 msg="RateLimitExceeded: too many login attempts" ip=10.1.238.68
+2025-08-23T09:01:55.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=1e3be9d35b884402 trace_id=1b2045a2cf614395bdf32ebbb7708d85 msg="login success" ip=10.1.242.105
+2025-08-23T09:02:02.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=4da5940f60ed4e6d trace_id=35597ac98b4d4c608eb030b5a5822bf5 msg="user locked after 5 failed attempts" ip=10.1.36.190
+2025-08-23T09:02:09.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=786490a47ce140f6 trace_id=91b6881d72fa42a5b88e6a78642fe164 msg="login success" ip=10.1.109.73
+2025-08-23T09:02:16.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=cd08c31e6d03483f trace_id=d199007045834f3c946246e962d5d6a7 msg="JWT expired" ip=10.1.18.129
+2025-08-23T09:02:21.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=43d19fd610644645 trace_id=17b8b4452eab4c14bfd6220e5c662347 msg="user locked after 5 failed attempts" ip=10.1.143.151
+2025-08-23T09:02:27.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=cab33e6d18df4434 trace_id=b7cd12c1ab314c6da54ed8f863ff3bba msg="OIDC provider timeout" ip=10.1.24.99
+2025-08-23T09:02:35.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=781e39ded0a0485d trace_id=49f9f37dbe864eabbf856e5c75de22cb msg="user locked after 5 failed attempts" ip=10.1.184.245
+2025-08-23T09:02:44.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=2bb65745c3b944a1 trace_id=00898dda355d4f97933680ab324a1a5f msg="invalid password" ip=10.1.3.49
+2025-08-23T09:02:49.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=153507d4c0854af2 trace_id=a43ef450658841d08a4acbf93f93774b msg="RateLimitExceeded: too many login attempts" ip=10.1.180.150
+2025-08-23T09:02:58.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=8d3298cd1556408d trace_id=7e4f8674673746078e12244f533fc362 msg="JWT expired" ip=10.1.152.96
+2025-08-23T09:03:03.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=6dc0b8221bc54321 trace_id=3dd8fe59084a421f94d667b0d02056af msg="JWT expired" ip=10.1.143.195
+2025-08-23T09:03:12.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=c17bc30565a34583 trace_id=788ceb82c91349babc1eaf48f0b5baa4 msg="JWT expired" ip=10.1.127.139
+2025-08-23T09:03:19.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=e6d26c38afb742f5 trace_id=66219d319ebc4232b0a520b6627e3250 msg="login success" ip=10.1.75.242
+2025-08-23T09:03:23.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=aa32cabb10ba4970 trace_id=d9ace69de6fd4a8fbfe031fa5925cf90 msg="login success" ip=10.1.226.94
+2025-08-23T09:03:31.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=d4522abd225a400d trace_id=402ba68d71164bbc805a660e7290c621 msg="OIDC provider timeout" ip=10.1.9.33
+2025-08-23T09:03:37.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=eb15589efa29482c trace_id=6648f9fd9bce4264b5ce570693d05456 msg="RateLimitExceeded: too many login attempts" ip=10.1.49.212
+2025-08-23T09:03:44.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=5884c36d38074a0a trace_id=f804be2cbbcb46b6a587b2159b96a594 msg="invalid password" ip=10.1.176.72
+2025-08-23T09:03:54.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=7f9ea265fb6d449f trace_id=f8ab1607de004e9aa92c9fce3fee30f7 msg="invalid password" ip=10.1.211.240
+2025-08-23T09:03:59.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=86853bb6f4a246ff trace_id=78687ee46de14f2a89a7aa49f5f2f537 msg="RateLimitExceeded: too many login attempts" ip=10.1.115.61
+2025-08-23T09:04:06.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=a6909c50bbd340f7 trace_id=d478e6c1ad5343dd92958c61e05cba16 msg="RateLimitExceeded: too many login attempts" ip=10.1.74.241
+2025-08-23T09:04:14.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=f8884bbf09a745da trace_id=2e68a2afbea847e6bf21640948a2ebcc msg="JWT expired" ip=10.1.49.59
+2025-08-23T09:04:20.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=b6bf3b76a43f4e4d trace_id=cb8ad2844b3b41bdb4253b75cb5b9bd9 msg="RateLimitExceeded: too many login attempts" ip=10.1.29.127
+2025-08-23T09:04:29.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=55041e313baf41ba trace_id=1e71dbad93ee4c549f0e2bf2280e3112 msg="user locked after 5 failed attempts" ip=10.1.77.121
+2025-08-23T09:04:33.000Z level=DEBUG service=auth host=auth-svc-1 ns=prod req_id=7134cfe5e5e54690 trace_id=f0f1a5f292864086b1bbab6723f20218 msg="user locked after 5 failed attempts" ip=10.1.186.203
+2025-08-23T09:04:42.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=d434f0799075449c trace_id=209ba3ae07af4a58927f43b06cec71a8 msg="JWT expired" ip=10.1.207.222
+2025-08-23T09:04:48.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=8410462db02b4da6 trace_id=e895dce5ae9c4dcfaa3ce64df1ba6235 msg="invalid password" ip=10.1.3.192
+2025-08-23T09:04:55.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=ce763e84e75c4362 trace_id=f1b95a786c1a4b01b43c718a32c3256e msg="JWT expired" ip=10.1.193.128
+2025-08-23T09:05:02.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=f3e6f08098984434 trace_id=990f5a5137dc42198641c7084ad917ce msg="login success" ip=10.1.67.252
+2025-08-23T09:05:11.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=b7b903e4ad3a43bb trace_id=58838f11bf6e4486951f37406a0c395c msg="OIDC provider timeout" ip=10.1.152.58
+2025-08-23T09:05:18.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=983d9fb032f44352 trace_id=4cc88e5185cb41b19fa672cc765ee6a1 msg="JWT expired" ip=10.1.234.9
+2025-08-23T09:05:23.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=c493886a82a148ad trace_id=212c587f728e4d51956507ec0ab147b9 msg="RateLimitExceeded: too many login attempts" ip=10.1.232.10
+2025-08-23T09:05:32.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=4a309739137c44fd trace_id=8e6c97b745e0497c843f7c864b67eeaa msg="invalid password" ip=10.1.45.78
+2025-08-23T09:05:39.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=625a0b0bf0424f85 trace_id=850b94690aaf4583a10ab27b4cde94fd msg="login success" ip=10.1.215.142
+2025-08-23T09:05:43.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=c44856954bb14401 trace_id=79c49f68308a4e538206f1446b352b21 msg="login success" ip=10.1.252.79
+2025-08-23T09:05:51.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=35f3302918104ce9 trace_id=198ba304030647a8a29941fda0c0037a msg="OIDC provider timeout" ip=10.1.146.226
+2025-08-23T09:05:57.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=2ab2d52ba903463e trace_id=1e0c4cf8260448a1a1cfb62e922bdd91 msg="invalid password" ip=10.1.39.111
+2025-08-23T09:06:04.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=937febeca8334b33 trace_id=5f69f76c6ded4651af7f5e98cae46c9d msg="login success" ip=10.1.222.83
+2025-08-23T09:06:13.000Z level=DEBUG service=auth host=auth-svc-3 ns=prod req_id=f1c2e838ad4c44f7 trace_id=d4ac73612da447c182d2223a180fd16d msg="user locked after 5 failed attempts" ip=10.1.141.42
+2025-08-23T09:06:18.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=030204eb74e64ab0 trace_id=5f21062d408a4c37863b66e1f0ac9039 msg="JWT expired" ip=10.1.179.109
+2025-08-23T09:06:28.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=7e8548e78e504477 trace_id=4b5986a0a019452cabc1f578a431014d msg="user locked after 5 failed attempts" ip=10.1.40.98
+2025-08-23T09:06:35.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=529c5b098e51486c trace_id=3e339632364f4da48cb27beace4c60ba msg="RateLimitExceeded: too many login attempts" ip=10.1.224.95
+2025-08-23T09:06:41.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=86e71233ed4f4119 trace_id=328bf3f955294e93b45e98fe60d42e4a msg="JWT expired" ip=10.1.101.68
+2025-08-23T09:06:49.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=c2877240c2d6496e trace_id=c265bff12a5847bfb97654b4f0e5aa39 msg="OIDC provider timeout" ip=10.1.99.126
+2025-08-23T09:06:54.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=2b99fd13e61e42d5 trace_id=438100aa58354497aaf8993a76a27091 msg="OIDC provider timeout" ip=10.1.8.12
+2025-08-23T09:07:03.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=249f1752fa094546 trace_id=37245e2d34b84b87900eae7cc1d3b2c5 msg="invalid password" ip=10.1.127.221
+2025-08-23T09:07:08.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=baa8a283a8f04bc2 trace_id=cffd864b207e44aba7142b6ab99ac71b msg="OIDC provider timeout" ip=10.1.199.91
+2025-08-23T09:07:14.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=8ae602c10aab466b trace_id=4b85e71b52a1420e9663a3d62a046ec5 msg="user locked after 5 failed attempts" ip=10.1.245.117
+2025-08-23T09:07:22.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=28ebc5d7f4fe4b76 trace_id=28610d3fd1a946509ba9bf4ce612fc28 msg="login success" ip=10.1.65.148
+2025-08-23T09:07:28.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=e4128bf3550f4db7 trace_id=17508b5476e34922b0f213d8fc8d7388 msg="RateLimitExceeded: too many login attempts" ip=10.1.214.70
+2025-08-23T09:07:36.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=735e6561173d4087 trace_id=d498fee02ba346f4842db7be54a5176d msg="login success" ip=10.1.250.82
+2025-08-23T09:07:43.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=1f58a34163b94e77 trace_id=4bcce866b5d7445d8c40fb374c781bd7 msg="JWT expired" ip=10.1.108.148
+2025-08-23T09:07:50.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=307288fb94b241b3 trace_id=8fcc99bf4d8a4adf9c23eeac6a045f6b msg="login success" ip=10.1.2.102
+2025-08-23T09:07:56.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=13eae0f351e34f21 trace_id=6fc98a66dd9b4a658f4c70fc7be3e2f4 msg="user locked after 5 failed attempts" ip=10.1.228.53
+2025-08-23T09:08:05.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=fb53a4da3dd74d39 trace_id=65f232a234a744538b9c038cc6961dc9 msg="invalid password" ip=10.1.169.133
+2025-08-23T09:08:11.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=e41f9d547d47429d trace_id=06fdaf1a4aec44eba7dd96ac8342857a msg="login success" ip=10.1.186.164
+2025-08-23T09:08:19.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=0197e0e97e4e4d9c trace_id=0b369dbd987a4b449c2dc70554a41d43 msg="RateLimitExceeded: too many login attempts" ip=10.1.140.21
+2025-08-23T09:08:25.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=7a67572c425c43de trace_id=051ccbfa82a14dd0acdb1f5c7566e49a msg="user locked after 5 failed attempts" ip=10.1.140.97
+2025-08-23T09:08:33.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=40cbcb724e0e4fb0 trace_id=3653287bbb724540bb5fbf0dc41df610 msg="invalid password" ip=10.1.208.195
+2025-08-23T09:08:39.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=718b8f34fb1845b8 trace_id=ff80fc91914743d98f361f709a67c78e msg="invalid password" ip=10.1.157.217
+2025-08-23T09:08:48.000Z level=DEBUG service=auth host=auth-svc-1 ns=prod req_id=aa1efbf6a71b424c trace_id=555662eeae5147b5b9ded551574d165d msg="user locked after 5 failed attempts" ip=10.1.114.123
+2025-08-23T09:08:53.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=7a6df94772734561 trace_id=d14a404cb11b4f3e9b30272b0ed446c1 msg="invalid password" ip=10.1.18.220
+2025-08-23T09:08:59.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=a25205cc15544f45 trace_id=076b436e7c7843fd82aee7d1dd76f44c msg="RateLimitExceeded: too many login attempts" ip=10.1.7.15
+2025-08-23T09:09:07.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=b66acb461de54aa8 trace_id=7e9284f32e964abca90acae879189337 msg="RateLimitExceeded: too many login attempts" ip=10.1.61.149
+2025-08-23T09:09:13.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=af5cafa57f6c49b1 trace_id=a7e0d136f5a34c67ab7af5197701c583 msg="RateLimitExceeded: too many login attempts" ip=10.1.43.253
+2025-08-23T09:09:20.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=44b7444e9af24e2b trace_id=f328b8afe0fb427c92e00e21cd4bcdd3 msg="RateLimitExceeded: too many login attempts" ip=10.1.116.1
+2025-08-23T09:09:30.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=11967adc75a6455b trace_id=92da6dde98244d55b6d4a13444581852 msg="login success" ip=10.1.85.65
+2025-08-23T09:09:36.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=c23fada524f84156 trace_id=6eab4cdf94544f549c5d012a11f57a40 msg="invalid password" ip=10.1.50.67
+2025-08-23T09:09:44.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=42ff580894e648ca trace_id=d83c066e917a468a83afe8545fe88a01 msg="user locked after 5 failed attempts" ip=10.1.152.245
+2025-08-23T09:09:49.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=514b2667ee8440e3 trace_id=326c3cd2eaa54d5da789223fdd458314 msg="JWT expired" ip=10.1.17.129
+2025-08-23T09:09:55.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=d36d0117bac14aed trace_id=ee22459308e243d9aa02bd69e97739fe msg="invalid password" ip=10.1.207.90
+2025-08-23T09:10:05.000Z level=DEBUG service=auth host=auth-svc-3 ns=prod req_id=d46f26f58f574850 trace_id=37c33f7713af45a0909eb52b8eb55dd3 msg="user locked after 5 failed attempts" ip=10.1.67.239
+2025-08-23T09:10:09.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=ae637d850558499d trace_id=cbc899cef5904f2395bed7769daee3f7 msg="user locked after 5 failed attempts" ip=10.1.148.241
+2025-08-23T09:10:19.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=48bcf6418b454ab2 trace_id=af91982205294909b417ea12acf3df9c msg="login success" ip=10.1.66.54
+2025-08-23T09:10:26.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=05f98f5f416448e0 trace_id=b88969e01cd041d686e2330ecf8ce26c msg="RateLimitExceeded: too many login attempts" ip=10.1.11.72
+2025-08-23T09:10:33.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=037bba41e97a4c8a trace_id=56e10b66aa4b4531a71a8bf40d010ed6 msg="RateLimitExceeded: too many login attempts" ip=10.1.25.151
+2025-08-23T09:10:37.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=4458e987948b4115 trace_id=0bf8ae770fc3498ea9e147d1517c2e9e msg="login success" ip=10.1.3.69
+2025-08-23T09:10:45.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=2c9c5c1bd89b417d trace_id=2435065012be4e5b80b1a4d65254af60 msg="invalid password" ip=10.1.53.245
+2025-08-23T09:10:54.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=f56850ff0bef419b trace_id=143ffe62c99441e4bb74a088908d83a5 msg="user locked after 5 failed attempts" ip=10.1.206.133
+2025-08-23T09:11:01.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=a5e61e6204eb4e6e trace_id=597756030e7f44b6ab721ba078de3b34 msg="JWT expired" ip=10.1.208.210
+2025-08-23T09:11:05.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=604074338d1648fe trace_id=8c37a37f39d045eeb15a8a2ed65c3af7 msg="login success" ip=10.1.147.48
+2025-08-23T09:11:15.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=ed46150c970a497e trace_id=5ab36dcc46ec401c94dced29323b9392 msg="JWT expired" ip=10.1.13.238
+2025-08-23T09:11:19.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=61826a68d56c4077 trace_id=c0021fad1ec64f729a3b29989882a8c0 msg="JWT expired" ip=10.1.65.100
+2025-08-23T09:11:28.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=32c4cd6673d2443f trace_id=05546d4ffeeb4614916cba3bbf302094 msg="login success" ip=10.1.190.90
+2025-08-23T09:11:36.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=67a78fb34f2d4642 trace_id=b751071a74d54c7fa198fecb5bfe2749 msg="invalid password" ip=10.1.0.115
+2025-08-23T09:11:41.000Z level=DEBUG service=auth host=auth-svc-2 ns=prod req_id=061806cb128d483d trace_id=d67319a2b2a44a62b699122a11742a6a msg="user locked after 5 failed attempts" ip=10.1.56.142
+2025-08-23T09:11:49.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=9c80028dad9f44cf trace_id=026cfe83678b441ba6d1c4d0fd195b2a msg="user locked after 5 failed attempts" ip=10.1.170.244
+2025-08-23T09:11:57.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=872045a1f4bd44c1 trace_id=2ca8387104ec411eab53c798596accc1 msg="login success" ip=10.1.215.145
+2025-08-23T09:12:01.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=501b3977892f4038 trace_id=9e51ab7e4b0b4a8ea0e7992fa770c242 msg="invalid password" ip=10.1.0.19
+2025-08-23T09:12:09.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=1cdd0596a0b341c6 trace_id=100997c594194a26ac65e9c57136e241 msg="RateLimitExceeded: too many login attempts" ip=10.1.125.237
+2025-08-23T09:12:16.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=fd834f1c1e154140 trace_id=e3c5afc41d5649c68ff3c31d94162823 msg="user locked after 5 failed attempts" ip=10.1.126.146
+2025-08-23T09:12:24.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=1fbe3b953e234307 trace_id=79dba1d12a6a4143b103a6f4f17115fe msg="login success" ip=10.1.59.159
+2025-08-23T09:12:31.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=e9360d547b024fcc trace_id=1546e04d3041427b897acb960451837c msg="JWT expired" ip=10.1.83.217
+2025-08-23T09:12:38.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=28254e57325444b3 trace_id=09e6bc6e6353478a95c5621c947d91e3 msg="login success" ip=10.1.252.193
+2025-08-23T09:12:43.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=152f3efbab8b4349 trace_id=18b4372c09bc4d96a71c9ac5f32a6a95 msg="invalid password" ip=10.1.108.126
+2025-08-23T09:12:53.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=ac9486f6627e421b trace_id=4723ece80f764752a5192773317d8f46 msg="user locked after 5 failed attempts" ip=10.1.246.4
+2025-08-23T09:12:59.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=52bb4a2507264501 trace_id=3c34c2801a434cfbb5c6d396bc2bdb11 msg="user locked after 5 failed attempts" ip=10.1.247.130
+2025-08-23T09:13:04.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=600c9e2d2b1b4011 trace_id=99a11c9276884ebeb438fb8b6fbe9c88 msg="RateLimitExceeded: too many login attempts" ip=10.1.60.192
+2025-08-23T09:13:14.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=dfe4826fc3154ca6 trace_id=d71da3d3e272415296c095ef9c37e2f4 msg="login success" ip=10.1.177.59
+2025-08-23T09:13:21.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=9409360a40e942a6 trace_id=c113ebf2f45f40719edff1a39c834547 msg="JWT expired" ip=10.1.98.111
+2025-08-23T09:13:28.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=8988ef6a6b114366 trace_id=3bc9228a25744d078b641d1f8e6bb63d msg="JWT expired" ip=10.1.44.90
+2025-08-23T09:13:35.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=02fad0ebe3c7415f trace_id=a392ed662bb24bf6ab015e33516a19e8 msg="login success" ip=10.1.75.178
+2025-08-23T09:13:40.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=c758763ba6ce4c39 trace_id=470ba023f6e244948bbb2ad10f7858b0 msg="JWT expired" ip=10.1.68.174
+2025-08-23T09:13:46.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=4e92177d2ffe468d trace_id=07a748184f2240e6b215bf57c6979e0b msg="JWT expired" ip=10.1.144.95
+2025-08-23T09:13:54.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=af3cc8de60f24479 trace_id=27a18c67be84430b8df730236fb8bf48 msg="user locked after 5 failed attempts" ip=10.1.228.107
+2025-08-23T09:14:00.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=89ee4a37b496486d trace_id=807033ed1bb040cba620078b6b6d754d msg="JWT expired" ip=10.1.92.54
+2025-08-23T09:14:09.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=edb06dc7d1ac4076 trace_id=7ecabe20fc66424caa3f81c0aafafcfa msg="invalid password" ip=10.1.32.79
+2025-08-23T09:14:17.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=0db493c6d7804e5a trace_id=2f024ea13cce47959dcfd3dd76de8900 msg="OIDC provider timeout" ip=10.1.192.227
+2025-08-23T09:14:21.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=36928095fb654782 trace_id=a4ac266764db4a099a55c7e5394ee924 msg="user locked after 5 failed attempts" ip=10.1.69.45
+2025-08-23T09:14:30.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=dc83012f51b544da trace_id=11954d4d28094973aceea0a5dbd29c4d msg="invalid password" ip=10.1.81.168
+2025-08-23T09:14:35.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=a2893ddb15ce4dfe trace_id=59ca44eb2433483e970d787f78926603 msg="login success" ip=10.1.184.92
+2025-08-23T09:14:42.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=ecdf9afcc10a444f trace_id=b9a6c5a87209496084c6e55e920d8c75 msg="JWT expired" ip=10.1.188.131
+2025-08-23T09:14:52.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=0750473975fe4370 trace_id=c573a405354446b69c640f52c0f2caf7 msg="user locked after 5 failed attempts" ip=10.1.110.213
+2025-08-23T09:14:57.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=4351e32708e14346 trace_id=a76a8900162844d4b7b7985db295d2b1 msg="invalid password" ip=10.1.53.199
+2025-08-23T09:15:05.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=e36f4039b430413d trace_id=d4aa88ebe7ec4e81964321daf7fe5fda msg="OIDC provider timeout" ip=10.1.147.7
+2025-08-23T09:15:11.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=965d4a84847347cc trace_id=e1aad21d25b4483b8adb85b5cc2da23e msg="JWT expired" ip=10.1.72.167
+2025-08-23T09:15:20.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=11ad4cae62af429f trace_id=f7f90c9df7da4c928e344c20b490ea39 msg="OIDC provider timeout" ip=10.1.240.178
+2025-08-23T09:15:26.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=e25e178e1fe1426a trace_id=7294cf61089040c894dfcbfd8267af0e msg="RateLimitExceeded: too many login attempts" ip=10.1.219.53
+2025-08-23T09:15:32.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=e12e489be443447d trace_id=1fc6e30247b9432eb3b1d99e24e1ee85 msg="invalid password" ip=10.1.33.17
+2025-08-23T09:15:41.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=5cd1068a457a451c trace_id=01a077af64534b60b510f32429aeb317 msg="JWT expired" ip=10.1.3.95
+2025-08-23T09:15:48.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=725125d3b26743c9 trace_id=f61bfbc896004033b2992be1fcfd2096 msg="user locked after 5 failed attempts" ip=10.1.11.70
+2025-08-23T09:15:52.000Z level=DEBUG service=auth host=auth-svc-2 ns=prod req_id=0785d8e917184f52 trace_id=7678d1ddc86f4dd2b96463e8780c5e4c msg="user locked after 5 failed attempts" ip=10.1.203.129
+2025-08-23T09:16:00.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=459cace2f0434533 trace_id=b33a6614b5ec4a6ab7c70207bbbf24d6 msg="RateLimitExceeded: too many login attempts" ip=10.1.60.111
+2025-08-23T09:16:06.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=f22a12a2975b4671 trace_id=bde5e33945df40b7bda53bd33b8dafc3 msg="user locked after 5 failed attempts" ip=10.1.49.39
+2025-08-23T09:16:13.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=1e9535de17c34b11 trace_id=90864000ac224f199a19d31c6033505b msg="user locked after 5 failed attempts" ip=10.1.7.196
+2025-08-23T09:16:23.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=19ebb8542ac445f6 trace_id=87c2c1e7864f44618a2b1650d61e32cc msg="OIDC provider timeout" ip=10.1.21.95
+2025-08-23T09:16:27.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=77ad2637e0fc47c7 trace_id=90504d73312a4fdc92f91faefa980f01 msg="OIDC provider timeout" ip=10.1.216.145
+2025-08-23T09:16:36.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=ecfc3365cfec483a trace_id=fd49a0787a9b4494851a126564ccea8d msg="JWT expired" ip=10.1.57.156
+2025-08-23T09:16:44.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=d736e89b07a44461 trace_id=6bdc1437bef346499515bf997dbb1eab msg="JWT expired" ip=10.1.64.24
+2025-08-23T09:16:51.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=f052fcd41f964cf1 trace_id=db84e3c99dd94c55ac90309f7a4dacee msg="invalid password" ip=10.1.205.68
+2025-08-23T09:16:57.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=fe94b3799f274f45 trace_id=ce2094523d5c45019c9fa332497b7479 msg="JWT expired" ip=10.1.53.215
+2025-08-23T09:17:03.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=d2f654d51aa74a99 trace_id=90e7c9af5b88413e92e5a07d94f83a0d msg="JWT expired" ip=10.1.124.49
+2025-08-23T09:17:10.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=6e49c7668c524d38 trace_id=49f4b9e6b4394c0785af47991cb3eaf3 msg="RateLimitExceeded: too many login attempts" ip=10.1.160.107
+2025-08-23T09:17:16.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=b07ae46788134ff8 trace_id=07e9fd8b9dba4410adb245b66ea4f679 msg="RateLimitExceeded: too many login attempts" ip=10.1.123.92
+2025-08-23T09:17:26.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=9a89e6787eb64c86 trace_id=a3511eaa44b64dcd84655fe0bdb729da msg="JWT expired" ip=10.1.135.159
+2025-08-23T09:17:31.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=2494937fdf274213 trace_id=bbd953bca9df4e778c0b104d9430dc07 msg="JWT expired" ip=10.1.214.223
+2025-08-23T09:17:38.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=f34db796a6084047 trace_id=5708b7991923444893b404ab51ab0e19 msg="OIDC provider timeout" ip=10.1.211.78
+2025-08-23T09:17:45.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=39ef0859d84143fa trace_id=13affb97ed6b47c397adf6351bfffd7d msg="OIDC provider timeout" ip=10.1.219.210
+2025-08-23T09:17:54.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=20abef3e1d79427a trace_id=954321198f4f42f9835751254e603d79 msg="user locked after 5 failed attempts" ip=10.1.117.194
+2025-08-23T09:17:58.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=1e146e37338a42f6 trace_id=5c673791954c44feb7a2afff78ef3247 msg="OIDC provider timeout" ip=10.1.32.97
+2025-08-23T09:18:07.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=b54ba892f82c4ad7 trace_id=42cbf80dcdf241b08bf91530e18bc2f9 msg="RateLimitExceeded: too many login attempts" ip=10.1.190.71
+2025-08-23T09:18:14.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=01b43488aafd46ee trace_id=f118c7dd134a4a6489b70653505ec319 msg="user locked after 5 failed attempts" ip=10.1.108.213
+2025-08-23T09:18:22.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=e3e03bf712a34146 trace_id=8ce2e163877f4e068374247ba0e49467 msg="OIDC provider timeout" ip=10.1.131.186
+2025-08-23T09:18:26.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=3c553c7ff348428c trace_id=9b2bbde210c64290a81d95c24d06ee76 msg="invalid password" ip=10.1.190.94
+2025-08-23T09:18:34.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=9ad6449e7cdf40a2 trace_id=926e37dcc71449669cd3a948ebf5efce msg="user locked after 5 failed attempts" ip=10.1.200.114
+2025-08-23T09:18:41.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=0fef84cef6d74194 trace_id=4b201c83e4ec47c7bdc72cd45bba3450 msg="invalid password" ip=10.1.255.235
+2025-08-23T09:18:50.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=2542a9129f854c62 trace_id=c9378e4702de41a0bf61ebe5c4dd8720 msg="login success" ip=10.1.115.36
+2025-08-23T09:18:55.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=9ed81e968a4a4277 trace_id=c5cb06d8cb924097bec1af46f9307eba msg="JWT expired" ip=10.1.117.105
+2025-08-23T09:19:01.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=555719a7c831421b trace_id=48d13e8791394137819123625f9fa4b1 msg="user locked after 5 failed attempts" ip=10.1.204.77
+2025-08-23T09:19:08.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=19136e03eab44361 trace_id=7a502bf9b42e406e89c825b296d46d24 msg="user locked after 5 failed attempts" ip=10.1.204.201
+2025-08-23T09:19:17.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=b93ceef2eed24b59 trace_id=4a376206a8e44deaa35c9312ff59180d msg="invalid password" ip=10.1.19.96
+2025-08-23T09:19:25.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=cf7ff72840824c8a trace_id=28abfe46a30d471081688a0b7ac4e3b0 msg="OIDC provider timeout" ip=10.1.136.59
+2025-08-23T09:19:31.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=579b36700d324131 trace_id=2aca99fbb83b431db2b371e1e8dc929c msg="OIDC provider timeout" ip=10.1.174.107
+2025-08-23T09:19:38.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=6e2a25332dae43f2 trace_id=b036332b16d24979aa6140ec4abea4a5 msg="OIDC provider timeout" ip=10.1.52.231
+2025-08-23T09:19:44.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=da347f8157ae419c trace_id=e3cfc8e1ff4c4e938f87ab23643ec00d msg="user locked after 5 failed attempts" ip=10.1.124.162
+2025-08-23T09:19:53.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=c681742a0dc24dd1 trace_id=1c6ec621bace44fea1d6588dd10cb708 msg="JWT expired" ip=10.1.23.233
+2025-08-23T09:19:58.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=6ebd606f047e4e07 trace_id=e3f96d846ec84561beea68a19c570b16 msg="JWT expired" ip=10.1.62.98
+2025-08-23T09:20:04.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=2a12ef22a80947b2 trace_id=1667d3e2b8d1491c88158435cbab0bc3 msg="login success" ip=10.1.41.250
+2025-08-23T09:20:14.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=3192ceabe16c4f3a trace_id=c1382573afa24e7e95e43ee2ca4f2b67 msg="user locked after 5 failed attempts" ip=10.1.2.195
+2025-08-23T09:20:20.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=a2f14a809317464a trace_id=447b4e89b073488a87e1ad006eb7477c msg="invalid password" ip=10.1.127.131
+2025-08-23T09:20:25.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=8a8f87892b0d4216 trace_id=43ff43f42c75401a906c4c5ad13091aa msg="RateLimitExceeded: too many login attempts" ip=10.1.20.215
+2025-08-23T09:20:33.000Z level=DEBUG service=auth host=auth-svc-3 ns=prod req_id=9daafbc2842a4f68 trace_id=859f9a77bbbb441aa0bc1a0fe6071d58 msg="user locked after 5 failed attempts" ip=10.1.237.1
+2025-08-23T09:20:41.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=33c16016836d4f0b trace_id=f1792d7df18b41f2bae3faad72ce5b69 msg="invalid password" ip=10.1.96.138
+2025-08-23T09:20:48.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=9d8712988ce849a4 trace_id=dca1084e6ce648328f556bcff61f7bf1 msg="user locked after 5 failed attempts" ip=10.1.34.185
+2025-08-23T09:20:55.000Z level=DEBUG service=auth host=auth-svc-3 ns=prod req_id=65885cad9af54336 trace_id=343a7d5b293a40aea9d62eff8f9e0e49 msg="login success" ip=10.1.240.93
+2025-08-23T09:21:02.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=0203e1414efb4186 trace_id=64bbdadacd424ebd95d57166262029c1 msg="OIDC provider timeout" ip=10.1.220.2
+2025-08-23T09:21:08.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=491185ebc69940a5 trace_id=c7b973e792a4466dac9995731f78207d msg="OIDC provider timeout" ip=10.1.12.39
+2025-08-23T09:21:14.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=846a54c513b04877 trace_id=ae89a294e8cb4641b03fc7a666a9149a msg="RateLimitExceeded: too many login attempts" ip=10.1.37.158
+2025-08-23T09:21:23.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=5b08354ae2a04147 trace_id=096c2189dfb9475a8a2de94a79a1671b msg="login success" ip=10.1.159.23
+2025-08-23T09:21:28.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=95142e78442a4a95 trace_id=ee04845264c14f43a805f8548f246752 msg="user locked after 5 failed attempts" ip=10.1.41.127
+2025-08-23T09:21:38.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=53bc258d144a4fa5 trace_id=9084fd62850943ff867d6b91424c201f msg="invalid password" ip=10.1.7.207
+2025-08-23T09:21:43.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=0f42ffe078154611 trace_id=276e4431fdb34285a5c4a29e01b8e111 msg="user locked after 5 failed attempts" ip=10.1.61.243
+2025-08-23T09:21:49.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=beea872937ea4d08 trace_id=e20ed10907f64472b1cc343fdf2e42fe msg="login success" ip=10.1.171.249
+2025-08-23T09:21:57.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=863d68cdc12b4e1c trace_id=3711a99f21c748908cad1f7db77b1bed msg="RateLimitExceeded: too many login attempts" ip=10.1.122.211
+2025-08-23T09:22:05.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=ef33d7f5b1e540c5 trace_id=eecd1b12e9e64b559cd2bd3055068733 msg="user locked after 5 failed attempts" ip=10.1.138.254
+2025-08-23T09:22:10.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=8cc982349e2041fa trace_id=89ce027e4d864036ac3735a7bee87675 msg="JWT expired" ip=10.1.165.186
+2025-08-23T09:22:19.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=2ec6f0a549764395 trace_id=bf4c6126ead241c68eb9f0c4fa28a98f msg="login success" ip=10.1.140.72
+2025-08-23T09:22:26.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=9b2079b7e4e74c5b trace_id=d47992e6d4824d6cb3c4b791c230c8b9 msg="user locked after 5 failed attempts" ip=10.1.63.34
+2025-08-23T09:22:34.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=1a1df5d3457f4b83 trace_id=45d4dcbe17614ca89138d3a8906c9160 msg="login success" ip=10.1.52.157
+2025-08-23T09:22:40.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=456d030aac964dbc trace_id=8fd0568250984419ab16e94ca0417222 msg="login success" ip=10.1.37.158
+2025-08-23T09:22:46.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=f3fe4b180a9742a4 trace_id=12502b548a654960a037879336e02bf2 msg="JWT expired" ip=10.1.95.236
+2025-08-23T09:22:53.000Z level=DEBUG service=auth host=auth-svc-2 ns=prod req_id=489987bc38f84d70 trace_id=6612acbfa0704db5a74b18f9432262cc msg="user locked after 5 failed attempts" ip=10.1.11.190
+2025-08-23T09:22:59.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=4462252c30ee4d60 trace_id=a828efb5a39c4beeb21e0574eb03586f msg="OIDC provider timeout" ip=10.1.226.166
+2025-08-23T09:23:08.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=7e6b438daf614f17 trace_id=33c3ce310ac644b5a97936c253ad7d4b msg="invalid password" ip=10.1.228.157
+2025-08-23T09:23:16.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=4568e8232f4344c9 trace_id=46bd5a9f4d69418b98acb1183d1d72aa msg="OIDC provider timeout" ip=10.1.138.176
+2025-08-23T09:23:23.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=a73cfcf396e14cc6 trace_id=0599240dc33d49e5b2e7ad13e82cc58a msg="JWT expired" ip=10.1.66.247
+2025-08-23T09:23:28.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=850d9ac4ef374a84 trace_id=57581c4c105a476098380a73f6b24a56 msg="login success" ip=10.1.123.241
+2025-08-23T09:23:37.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=f5c1772b81c54402 trace_id=5b9777e575d249239f2c6ae4c319631d msg="JWT expired" ip=10.1.197.104
+2025-08-23T09:23:44.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=57ba96385cef4fd6 trace_id=96ef88ce67e74e6d825c5462fb62a533 msg="invalid password" ip=10.1.120.44
+2025-08-23T09:23:50.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=6f14e468cd004491 trace_id=46eace73f6aa4ad3bc3b4f088a01984c msg="invalid password" ip=10.1.246.1
+2025-08-23T09:23:57.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=ca2fc20577014717 trace_id=8ef21d1750f5460b94dd8e80f9ad41fa msg="login success" ip=10.1.164.55
+2025-08-23T09:24:04.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=c564207531a349c4 trace_id=ba53fadb7f144819a0516fd6b6747ca1 msg="JWT expired" ip=10.1.197.198
+2025-08-23T09:24:12.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=9b1f47dedb0d4eb0 trace_id=6c3f9bbec4904412855c313166717f68 msg="invalid password" ip=10.1.36.76
+2025-08-23T09:24:17.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=f84b14b0165848cd trace_id=71e3bf86bc734cb18682df9e89485ab1 msg="invalid password" ip=10.1.20.145
+2025-08-23T09:24:24.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=0dee18399c8b435b trace_id=15c4e665d61c470e8a65ff2e6b37e69b msg="user locked after 5 failed attempts" ip=10.1.76.20
+2025-08-23T09:24:32.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=2a7b3627727345b5 trace_id=001b51cd1cec4cbba4fc82fa9b651b2d msg="user locked after 5 failed attempts" ip=10.1.124.96
+2025-08-23T09:24:39.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=466664c61bb741b9 trace_id=67b83160c3104cf6bfbc3854cb3382da msg="login success" ip=10.1.70.204
+2025-08-23T09:24:47.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=5bed8604dfa94e10 trace_id=ce02796a120c44139d429d701c7afd2c msg="OIDC provider timeout" ip=10.1.125.115
+2025-08-23T09:24:51.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=eac5c74be7d04b93 trace_id=4b29bd5b3181475db9f044fecf5298a6 msg="RateLimitExceeded: too many login attempts" ip=10.1.203.107
+2025-08-23T09:24:59.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=f0523ff38bbf4829 trace_id=c0b26cfb18f34f1eb1e810b612f55ad2 msg="login success" ip=10.1.65.140
+2025-08-23T09:25:07.000Z level=DEBUG service=auth host=auth-svc-3 ns=prod req_id=fadeb1f976464bd5 trace_id=1a8ce8b29d3d4a9398668942da3babd3 msg="user locked after 5 failed attempts" ip=10.1.155.10
+2025-08-23T09:25:15.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=aaf0936073ec4964 trace_id=0c6699aaf83c4715ae113a0dd94c0f1e msg="OIDC provider timeout" ip=10.1.197.189
+2025-08-23T09:25:20.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=ed2b680b2f9e4907 trace_id=16b6b6404fd84e5a937049fb274475f8 msg="JWT expired" ip=10.1.65.130
+2025-08-23T09:25:29.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=62c04a513fb54e59 trace_id=e2fd8e98352844bc984e6151e2a323cd msg="JWT expired" ip=10.1.248.151
+2025-08-23T09:25:34.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=84bc112d47b64664 trace_id=66cc357f8e4d46b48fe25b43d60bff7d msg="JWT expired" ip=10.1.182.204
+2025-08-23T09:25:41.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=094367ddf03f42ad trace_id=a91882a58f41426894c941b8576e6bb5 msg="login success" ip=10.1.40.180
+2025-08-23T09:25:48.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=a0b3d9278d974651 trace_id=07ef91e17b134f2bb1c5658f222ff8ff msg="RateLimitExceeded: too many login attempts" ip=10.1.50.123
+2025-08-23T09:25:55.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=d48b60e054fc40ac trace_id=d3772cfdf39b47bf85180d222b139259 msg="JWT expired" ip=10.1.249.196
+2025-08-23T09:26:03.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=7087c9590bfe4489 trace_id=a18f6c9a8c444dd7925c7ec906093d96 msg="RateLimitExceeded: too many login attempts" ip=10.1.64.48
+2025-08-23T09:26:09.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=1b6f766f071947a2 trace_id=30db54b0effc47bea4cb33210a6531ad msg="login success" ip=10.1.245.178
+2025-08-23T09:26:17.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=93bca5e143fb4710 trace_id=312730a418a1480992e6434749008cfb msg="invalid password" ip=10.1.80.27
+2025-08-23T09:26:23.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=5e8104b46d8f4bab trace_id=c5e070a748c64b599d4ee92bea12ae5c msg="login success" ip=10.1.193.201
+2025-08-23T09:26:30.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=3b7d4edbf4494445 trace_id=00530de4bbea4a60b5dd09248fe1a9ea msg="user locked after 5 failed attempts" ip=10.1.114.38
+2025-08-23T09:26:36.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=cfe7cffab9f441b8 trace_id=73fab24fa79b488b80e02050541ba8ac msg="JWT expired" ip=10.1.115.142
+2025-08-23T09:26:45.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=6dfdb267cc2144d5 trace_id=8125f41401ae4a199c6a32b17e4625b4 msg="RateLimitExceeded: too many login attempts" ip=10.1.50.127
+2025-08-23T09:26:50.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=f9de31f6a0704212 trace_id=1cfd7e1009e449faa55af699c4677066 msg="login success" ip=10.1.122.69
+2025-08-23T09:26:59.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=71b49e28da544b6d trace_id=f4dd9bef3eff4c938c94186521c4b8d4 msg="JWT expired" ip=10.1.54.67
+2025-08-23T09:27:07.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=fb0b31f9c0e2436d trace_id=be98d00692824cb4ae56b5452f7d117b msg="RateLimitExceeded: too many login attempts" ip=10.1.239.176
+2025-08-23T09:27:12.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=e38de94293fa4557 trace_id=72c954afe89d4a1fb159562228187db2 msg="RateLimitExceeded: too many login attempts" ip=10.1.76.224
+2025-08-23T09:27:18.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=5c7b1d32b4d04731 trace_id=978756374cda4bea8203bdde8152c900 msg="RateLimitExceeded: too many login attempts" ip=10.1.99.107
+2025-08-23T09:27:27.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=a9ad700c85fe40a0 trace_id=cd16d09095f948d886449a9702f22166 msg="OIDC provider timeout" ip=10.1.185.85
+2025-08-23T09:27:32.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=ac539474982e42a9 trace_id=6aa98d27968245d8ac966d2ddcf65e7d msg="login success" ip=10.1.217.156
+2025-08-23T09:27:40.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=3551a49643964605 trace_id=811a39a51508493f90f6cfb7ec907a8f msg="OIDC provider timeout" ip=10.1.96.142
+2025-08-23T09:27:46.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=a518e376de614860 trace_id=6d94e5a65b1d4d31ae3a13bdd3610018 msg="invalid password" ip=10.1.44.104
+2025-08-23T09:27:55.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=6ec67e6c47c74eb0 trace_id=e2ef3f5341a44271807960ed3ed3bb99 msg="login success" ip=10.1.12.83
+2025-08-23T09:28:02.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=1fade4ba2e9a42e1 trace_id=e81acbcce00b49bb8ac5c999f02368ef msg="OIDC provider timeout" ip=10.1.31.196
+2025-08-23T09:28:10.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=5f0ae61cf8c44d2b trace_id=ae7a1fd61be447c296087e2dd19f25ab msg="RateLimitExceeded: too many login attempts" ip=10.1.202.73
+2025-08-23T09:28:14.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=fa875f6a415642d8 trace_id=62294a3e951a41dfab10700bf6d4e44b msg="RateLimitExceeded: too many login attempts" ip=10.1.46.146
+2025-08-23T09:28:24.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=ef5e5b2c0df94d33 trace_id=9bf6970b572f4b96a83cf7c5253a978b msg="RateLimitExceeded: too many login attempts" ip=10.1.249.136
+2025-08-23T09:28:31.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=ad3f5999123042ba trace_id=3a37349e471f4c6294bf71a313ce6b97 msg="RateLimitExceeded: too many login attempts" ip=10.1.106.200
+2025-08-23T09:28:36.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=732b723814d942c9 trace_id=9d5f3a31ab0c4ca8a1b5e5dbfe788981 msg="invalid password" ip=10.1.185.86
+2025-08-23T09:28:43.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=62f2c808fbc3414e trace_id=e8b2e261919348e9b0eb7d5e0baf4a0c msg="JWT expired" ip=10.1.87.28
+2025-08-23T09:28:51.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=8a6385fb0f424834 trace_id=cfb1d727727b4edf9b7f2e2b1ffc1408 msg="login success" ip=10.1.240.61
+2025-08-23T09:28:56.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=b65c98432a9b477d trace_id=e7926d9152b24a3fab4cdc1d51e4ac67 msg="OIDC provider timeout" ip=10.1.136.133
+2025-08-23T09:29:06.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=66440aeffba04d5b trace_id=84ddeb4929ed453cba88c2198f35aeff msg="OIDC provider timeout" ip=10.1.42.123
+2025-08-23T09:29:13.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=44dad970f6d14aaa trace_id=d017b8d593b245598f9d97190b77ba3d msg="RateLimitExceeded: too many login attempts" ip=10.1.150.237
+2025-08-23T09:29:19.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=8ab1976dc83e4fb1 trace_id=39cce9eee6d04b48872d8bbde0c8e56e msg="user locked after 5 failed attempts" ip=10.1.33.131
+2025-08-23T09:29:26.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=3005f2cfab764e00 trace_id=695fc33acc0d44eaa840da63f4a0eea0 msg="RateLimitExceeded: too many login attempts" ip=10.1.242.236
+2025-08-23T09:29:33.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=d39f6fd0790a4cbb trace_id=239399e207d4429e8c76251061aa3888 msg="JWT expired" ip=10.1.7.149
+2025-08-23T09:29:39.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=857e732a78a4433a trace_id=def4a46265d8441eb0546315208f752f msg="OIDC provider timeout" ip=10.1.53.56
+2025-08-23T09:29:46.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=22058eb852374ecf trace_id=70e8a390a32a4e728a045b21f869c782 msg="login success" ip=10.1.253.246
+2025-08-23T09:29:53.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=80f33a8722bd403f trace_id=267bf7140166426ea58d129f3e401bc5 msg="OIDC provider timeout" ip=10.1.21.54
+2025-08-23T09:30:02.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=67aff9c7d39c4b73 trace_id=2dee69fb45594606b05f174b3b486f81 msg="user locked after 5 failed attempts" ip=10.1.53.204
+2025-08-23T09:30:09.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=cff4a9b64ed048c9 trace_id=069aa39824e14b0fa0356937bb96406e msg="login success" ip=10.1.86.186
+2025-08-23T09:30:16.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=87b66beb0b034c6b trace_id=f5edccfb89684713ae079cad955e87b9 msg="RateLimitExceeded: too many login attempts" ip=10.1.184.85
+2025-08-23T09:30:22.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=71a0a37443d845a8 trace_id=96fdeef6bb8d4f05a9a659def16356c6 msg="login success" ip=10.1.245.188
+2025-08-23T09:30:28.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=d54818ec80e6428e trace_id=bd06074633724d3da8f465223894774a msg="login success" ip=10.1.248.198
+2025-08-23T09:30:35.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=7dd398cf001a4d0a trace_id=1e904197dae341b98b8f9c9d0f1475d9 msg="RateLimitExceeded: too many login attempts" ip=10.1.128.247
+2025-08-23T09:30:41.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=3134c7b47fe54895 trace_id=778cd65bada448c8a5ca37acbd17c360 msg="OIDC provider timeout" ip=10.1.23.133
+2025-08-23T09:30:49.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=a6f22fd40b9941b1 trace_id=19e5151f62084d84a48c71e713058524 msg="login success" ip=10.1.245.219
+2025-08-23T09:30:57.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=86b1f4693e674bc6 trace_id=04938ed7dfab4ba788107829868e9ab7 msg="login success" ip=10.1.27.236
+2025-08-23T09:31:04.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=3902746f88824136 trace_id=8d0066ad956543c59846635cd9102fbd msg="login success" ip=10.1.42.13
+2025-08-23T09:31:12.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=b19c23643f6945ae trace_id=bdee016645774f9290e9f1717c6c30d5 msg="user locked after 5 failed attempts" ip=10.1.103.60
+2025-08-23T09:31:18.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=0e49e7b65e2f4b77 trace_id=f49244f9a3ac4d1bba703a6f5a5f7f9c msg="invalid password" ip=10.1.43.211
+2025-08-23T09:31:23.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=58cdb15411354a4d trace_id=cb80cc3de4534c528cf3cf153f418a0a msg="user locked after 5 failed attempts" ip=10.1.176.171
+2025-08-23T09:31:33.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=73c4d6d83766431e trace_id=bf49c5e3c35b4387afabb03e6b41b0b3 msg="RateLimitExceeded: too many login attempts" ip=10.1.153.202
+2025-08-23T09:31:40.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=93240a0518254855 trace_id=c58d2cb8bb6b40e7a7a21018cad97e45 msg="RateLimitExceeded: too many login attempts" ip=10.1.123.7
+2025-08-23T09:31:44.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=bea46daed7d444e3 trace_id=8c6b69f09d264e9e9dca18eaebd73861 msg="user locked after 5 failed attempts" ip=10.1.237.15
+2025-08-23T09:31:53.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=f8655d84d3c14373 trace_id=a55269a8aa994723bca0f4721d595bd9 msg="user locked after 5 failed attempts" ip=10.1.24.152
+2025-08-23T09:32:01.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=23236c0163de474e trace_id=8b610f5437be493e9a20ff9c9efb3074 msg="user locked after 5 failed attempts" ip=10.1.112.151
+2025-08-23T09:32:07.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=60a50496b5e14813 trace_id=06cf8b1e46f64af591fe11855cd52bfd msg="RateLimitExceeded: too many login attempts" ip=10.1.38.107
+2025-08-23T09:32:14.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=5d5e68310098487a trace_id=45319746b8c44918887dcba05bfb5c5a msg="JWT expired" ip=10.1.241.99
+2025-08-23T09:32:21.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=90447c5ea58f42b6 trace_id=c63a67b2392b408b848412cf63e63692 msg="RateLimitExceeded: too many login attempts" ip=10.1.23.165
+2025-08-23T09:32:28.000Z level=DEBUG service=auth host=auth-svc-3 ns=prod req_id=fcd184026a88452b trace_id=18064a5f6de94d2fad5a379bea6e2bb5 msg="user locked after 5 failed attempts" ip=10.1.68.240
+2025-08-23T09:32:33.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=08f8699c94f3488e trace_id=18f792a5331943439295f21ca01a1fe5 msg="JWT expired" ip=10.1.130.91
+2025-08-23T09:32:42.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=c526f96e9cff4447 trace_id=1efc4477d55641e49a1518d5888dd462 msg="JWT expired" ip=10.1.196.10
+2025-08-23T09:32:47.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=0bb8cd9871b84d89 trace_id=a7da200af03241e5b8a03a50f14b017f msg="RateLimitExceeded: too many login attempts" ip=10.1.22.253
+2025-08-23T09:32:55.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=dfc54f8587c545c7 trace_id=b27cb3104bdb46d7949bbd6e4288a9ff msg="login success" ip=10.1.91.79
+2025-08-23T09:33:03.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=1d36d45ecaae4988 trace_id=7f75798c98c34bbea223df71358d2e72 msg="JWT expired" ip=10.1.178.241
+2025-08-23T09:33:10.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=43c95680593f4a82 trace_id=1fad90e26784477cbbcd288a9fb13322 msg="invalid password" ip=10.1.147.26
+2025-08-23T09:33:15.000Z level=DEBUG service=auth host=auth-svc-1 ns=prod req_id=01c1c05c9f274c87 trace_id=78aa6ddfcb9649c781d5f79bf3b47e89 msg="user locked after 5 failed attempts" ip=10.1.6.145
+2025-08-23T09:33:22.000Z level=DEBUG service=auth host=auth-svc-2 ns=prod req_id=1f55dc48b6cc4428 trace_id=ea5c445c74e74389bbc02f2f0833f95a msg="login success" ip=10.1.103.126
+2025-08-23T09:33:32.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=ffbae95ba66e412a trace_id=bc3d69ee4cb942f0a9a42a463b3a5fa4 msg="JWT expired" ip=10.1.223.240
+2025-08-23T09:33:39.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=2dcdcfc117ac45e6 trace_id=b1a0b13b426c408fb44dcdb47a64915e msg="invalid password" ip=10.1.63.64
+2025-08-23T09:33:43.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=c6c318e11a8649aa trace_id=4c0724ad8224432ab7e99e1cc9f27ae0 msg="login success" ip=10.1.135.5
+2025-08-23T09:33:51.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=0c1a2fbadd004f92 trace_id=32164acc3ccf460db0d34693dba30946 msg="JWT expired" ip=10.1.20.75
+2025-08-23T09:33:59.000Z level=DEBUG service=auth host=auth-svc-1 ns=prod req_id=875bcd61889a4107 trace_id=786ad5a6343346d891c34a2a02915833 msg="login success" ip=10.1.42.83
+2025-08-23T09:34:04.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=4734dc19309447a3 trace_id=815c6a27b23646ba98bc1a2fac93de51 msg="user locked after 5 failed attempts" ip=10.1.231.90
+2025-08-23T09:34:14.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=7b232003be9f4089 trace_id=aefb5781e0ed4ffe9a91bee306571cb1 msg="OIDC provider timeout" ip=10.1.76.37
+2025-08-23T09:34:19.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=e9384a3bdb6d4eb5 trace_id=d901336927254d5da645d6bcd854bca7 msg="user locked after 5 failed attempts" ip=10.1.113.251
+2025-08-23T09:34:25.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=2f0bb2e7c008451c trace_id=fe09f0b89a0145309504795de03e06f4 msg="OIDC provider timeout" ip=10.1.132.147
+2025-08-23T09:34:35.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=885849c0211d4dd7 trace_id=293848823ffc43d8aba40d76d2084faf msg="login success" ip=10.1.182.200
+2025-08-23T09:34:41.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=024c0de967444558 trace_id=8d49223c9114454aa4f8056bdef1e3af msg="user locked after 5 failed attempts" ip=10.1.77.77
+2025-08-23T09:34:47.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=a55f4175f78f45a8 trace_id=afce4ee6f61a40398b0ad5ed8e7fc1bd msg="JWT expired" ip=10.1.100.163
+2025-08-23T09:34:55.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=b1c5a2ad0b024a9b trace_id=0165f3177b244efc9c19a4cacbb6a7aa msg="user locked after 5 failed attempts" ip=10.1.250.117
+2025-08-23T09:35:02.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=c2c8680f058e4212 trace_id=699b30c24b7b487989bde840b0dec3d9 msg="user locked after 5 failed attempts" ip=10.1.98.103
+2025-08-23T09:35:10.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=a900dd8da0b24e30 trace_id=e9a7583495a7407ca0e1bdc6f3bf5b3d msg="JWT expired" ip=10.1.87.125
+2025-08-23T09:35:15.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=c00ce84c3b2c4fcd trace_id=5627d734b096478d8190fce7ec16eba6 msg="OIDC provider timeout" ip=10.1.17.195
+2025-08-23T09:35:23.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=083631c92b294b12 trace_id=b13c2ab5bee34a7199652f616a34d63f msg="invalid password" ip=10.1.96.152
+2025-08-23T09:35:30.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=27569f9cae81482b trace_id=37b7df29b99341c5bc08158f1d8bb88a msg="user locked after 5 failed attempts" ip=10.1.44.98
+2025-08-23T09:35:38.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=6f4df1ada3894577 trace_id=0da35bad6b0b4fa3b0eab42ba0cc6fb8 msg="invalid password" ip=10.1.183.143
+2025-08-23T09:35:45.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=fc53ba85cbfa48e6 trace_id=58379b6b21484c59a48c176b5154bd4d msg="OIDC provider timeout" ip=10.1.212.144
+2025-08-23T09:35:50.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=2cd3acb5f99343db trace_id=f4e6fcb9e51a45cfad2378b877195881 msg="invalid password" ip=10.1.14.103
+2025-08-23T09:35:59.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=c1079d2912654689 trace_id=9f3bb0d3c96f419d8161bf1b7b959e45 msg="OIDC provider timeout" ip=10.1.203.90
+2025-08-23T09:36:03.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=0e4f5dc971334dac trace_id=35241ef295014e02bfcaed0366402725 msg="RateLimitExceeded: too many login attempts" ip=10.1.82.10
+2025-08-23T09:36:10.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=6e69630d6f454cf9 trace_id=d03fbaaa4a914b5386b59699b34ac073 msg="RateLimitExceeded: too many login attempts" ip=10.1.93.194
+2025-08-23T09:36:20.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=0225c0983c92490e trace_id=ad91de06daaf49bfb0b8ab4db6b6ec2f msg="invalid password" ip=10.1.208.244
+2025-08-23T09:36:24.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=5f38b8f8f6bd4f62 trace_id=bc6e102ab82a40398425b978fc42322d msg="login success" ip=10.1.166.206
+2025-08-23T09:36:34.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=05ccb67ac04d43bd trace_id=f508f3599981475ea35e697ce06d1757 msg="user locked after 5 failed attempts" ip=10.1.232.101
+2025-08-23T09:36:40.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=d293f9b3a9974a32 trace_id=b2275f054fa1424b90655c2526278432 msg="JWT expired" ip=10.1.70.202
+2025-08-23T09:36:46.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=2ad3a4839ec74b06 trace_id=3b799cd4f3b4417bab29fc691f9be466 msg="OIDC provider timeout" ip=10.1.128.239
+2025-08-23T09:36:52.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=3c2fc09c89c74d6c trace_id=c0f7660602224823ab840ed85bc60936 msg="RateLimitExceeded: too many login attempts" ip=10.1.148.197
+2025-08-23T09:37:00.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=027f971d54414922 trace_id=95791b8f45694ddb8159c5aa3a2b7d64 msg="RateLimitExceeded: too many login attempts" ip=10.1.235.134
+2025-08-23T09:37:08.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=8359eedaa71349b0 trace_id=73c7e7f9fba34c0890250eb6050ec566 msg="OIDC provider timeout" ip=10.1.142.91
+2025-08-23T09:37:15.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=051df3c8bdbd4db1 trace_id=ffbbb0b1bcbc42108299b514d02078fd msg="JWT expired" ip=10.1.75.248
+2025-08-23T09:37:21.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=94d08bf78fa444fb trace_id=98b5ff0b50af425580fcf2e9682ab053 msg="RateLimitExceeded: too many login attempts" ip=10.1.233.108
+2025-08-23T09:37:29.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=5a438ab8066049ba trace_id=f463bc19b8c5423ca14abfc6a534fad7 msg="RateLimitExceeded: too many login attempts" ip=10.1.33.105
+2025-08-23T09:37:36.000Z level=WARN service=auth host=auth-svc-2 ns=prod req_id=54f8820195f54727 trace_id=cae9f65d75c748b69e5539f5b5d1c8af msg="login success" ip=10.1.239.39
+2025-08-23T09:37:43.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=e83e4701becb4f60 trace_id=db35aa17eff54a1c9f35f95d65cd7c62 msg="RateLimitExceeded: too many login attempts" ip=10.1.90.24
+2025-08-23T09:37:49.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=a2b7139194f54c6e trace_id=40228202282041799a3bac4c7fee711b msg="invalid password" ip=10.1.76.231
+2025-08-23T09:37:56.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=c8c1191a6caa4309 trace_id=b42283d5d5dc4fde984d4e986f9f4e56 msg="RateLimitExceeded: too many login attempts" ip=10.1.129.240
+2025-08-23T09:38:02.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=b5bca10019ac489e trace_id=9fff8d28c30a48d4bd88ab47709345c9 msg="OIDC provider timeout" ip=10.1.170.160
+2025-08-23T09:38:10.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=520bb4979e61405a trace_id=a565fa2996fc4934a3df0e5cdb2c21fb msg="user locked after 5 failed attempts" ip=10.1.191.28
+2025-08-23T09:38:16.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=1e2bfa5a25a1497e trace_id=54f785c4d16e4a63a9090aa3ac9111cd msg="OIDC provider timeout" ip=10.1.128.205
+2025-08-23T09:38:23.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=4920c199ec204104 trace_id=32160076d96f45d59b969ebbd703cdd4 msg="invalid password" ip=10.1.247.89
+2025-08-23T09:38:31.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=7fdf5b215d9a4b22 trace_id=8ba61ad42f654e9c86b7c65078eb627d msg="OIDC provider timeout" ip=10.1.120.180
+2025-08-23T09:38:40.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=ae83ce1bb9904b92 trace_id=e02d12f216da4dc4b22cdfbd9a88242f msg="JWT expired" ip=10.1.218.98
+2025-08-23T09:38:46.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=ccf66e21271c4d0f trace_id=660f2039c87c4b0c878b15ea5c7b7835 msg="RateLimitExceeded: too many login attempts" ip=10.1.43.226
+2025-08-23T09:38:52.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=cfa58c47c1574b7d trace_id=6c0ad04c66f04c6aa5d8ed09e057e6e4 msg="JWT expired" ip=10.1.96.70
+2025-08-23T09:38:59.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=3324c3b1edbf4a0b trace_id=64077ffff51044cba16fe382000cf4e0 msg="RateLimitExceeded: too many login attempts" ip=10.1.31.184
+2025-08-23T09:39:08.000Z level=DEBUG service=auth host=auth-svc-3 ns=prod req_id=955f24ee3e884797 trace_id=1d8a1ffe20d94259a702a0a54ee3ef3f msg="login success" ip=10.1.177.231
+2025-08-23T09:39:14.000Z level=WARN service=auth host=auth-svc-1 ns=prod req_id=f6ce9d00312e42af trace_id=6a5628c274ed402baeb359101fe9f09f msg="invalid password" ip=10.1.192.48
+2025-08-23T09:39:22.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=48a2de3726a04181 trace_id=35d33b8f7f87455980f695b856ec6ff6 msg="OIDC provider timeout" ip=10.1.83.250
+2025-08-23T09:39:29.000Z level=INFO service=auth host=auth-svc-3 ns=prod req_id=5457d2ff02db40ed trace_id=8c03b874ae1848059ecb55e2c7e0a995 msg="login success" ip=10.1.48.50
+2025-08-23T09:39:35.000Z level=INFO service=auth host=auth-svc-1 ns=prod req_id=8954c8a1e6634e42 trace_id=823389d5cb524c5ca5702206acffaef5 msg="user locked after 5 failed attempts" ip=10.1.138.231
+2025-08-23T09:39:43.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=7d4cac4eb5494b43 trace_id=8b0ca533100d4b5f96e7f37f34f9d532 msg="JWT expired" ip=10.1.34.161
+2025-08-23T09:39:47.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=8d91098c792c4bf4 trace_id=7db08c06c3ec4efd9c7e7ab8d97f5020 msg="OIDC provider timeout" ip=10.1.18.17
+2025-08-23T09:39:56.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=6b4ac8e704bd4598 trace_id=e0df4702482546e2817d22f1100ab69b msg="RateLimitExceeded: too many login attempts" ip=10.1.135.115
+2025-08-23T09:40:01.000Z level=ERROR service=auth host=auth-svc-2 ns=prod req_id=9321b8ec15b34bf7 trace_id=e9b1b926f13c4288bcc974f9caa84ca5 msg="login success" ip=10.1.121.147
+2025-08-23T09:40:10.000Z level=ERROR service=auth host=auth-svc-3 ns=prod req_id=3c757dcb07694d97 trace_id=181cc358c0674ce39ab0a99416c55e34 msg="JWT expired" ip=10.1.74.75
+2025-08-23T09:40:15.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=7327dcef63864cd2 trace_id=480b5c96d3f74f10b9e603a5b26ad14b msg="JWT expired" ip=10.1.4.190
+2025-08-23T09:40:22.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=76cdf94321eb409e trace_id=f573fc0861f04cccbf603cc0d2eb395c msg="user locked after 5 failed attempts" ip=10.1.181.199
+2025-08-23T09:40:32.000Z level=WARN service=auth host=auth-svc-3 ns=prod req_id=095e3d815e6f4e75 trace_id=fb23cb535cd5453c82dfcb3c38055ea7 msg="user locked after 5 failed attempts" ip=10.1.235.15
+2025-08-23T09:40:36.000Z level=ERROR service=auth host=auth-svc-1 ns=prod req_id=5d2f16271d274a5b trace_id=66380357a99f45cc8e3ac87d2de7e331 msg="OIDC provider timeout" ip=10.1.146.84
+2025-08-23T09:40:45.000Z level=INFO service=auth host=auth-svc-2 ns=prod req_id=a1e55625931f4658 trace_id=522ab27d5779456f82ebdbc48d8fbfbe msg="login success" ip=10.1.87.3

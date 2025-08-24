@@ -1,0 +1,350 @@
+2025-08-23T09:00:03.000Z level=WARN k8s_event ns=prod pod=api-aa8bed4e-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-72
+2025-08-23T09:00:09.000Z level=INFO k8s_event ns=prod pod=api-36a3a55a-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-78
+2025-08-23T09:00:15.000Z level=INFO k8s_event ns=prod pod=api-1c71818a-9 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-74
+2025-08-23T09:00:23.000Z level=WARN k8s_event ns=prod pod=api-f07606d5-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-10
+2025-08-23T09:00:31.000Z level=WARN k8s_event ns=prod pod=api-0bd787a9-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-47
+2025-08-23T09:00:36.000Z level=WARN k8s_event ns=prod pod=api-9caf503f-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-64
+2025-08-23T09:00:43.000Z level=WARN k8s_event ns=prod pod=api-6d42eb72-7 reason=Failed message="Liveness probe failed" node=ip-10-0-0-85
+2025-08-23T09:00:51.000Z level=INFO k8s_event ns=prod pod=api-2fca27d1-6 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-78
+2025-08-23T09:00:58.000Z level=WARN k8s_event ns=prod pod=api-b3bc1072-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-62
+2025-08-23T09:01:04.000Z level=WARN k8s_event ns=prod pod=api-31ffdab2-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-27
+2025-08-23T09:01:12.000Z level=INFO k8s_event ns=prod pod=api-6966fa8d-2 reason=Created message="Created container api" node=ip-10-0-0-39
+2025-08-23T09:01:20.000Z level=INFO k8s_event ns=prod pod=api-90604513-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-50
+2025-08-23T09:01:25.000Z level=WARN k8s_event ns=prod pod=api-c74eba48-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-65
+2025-08-23T09:01:34.000Z level=WARN k8s_event ns=prod pod=api-96311d71-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-10
+2025-08-23T09:01:38.000Z level=WARN k8s_event ns=prod pod=api-3cc6b2e3-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-53
+2025-08-23T09:01:47.000Z level=INFO k8s_event ns=prod pod=api-bf01ec7c-3 reason=Created message="Created container api" node=ip-10-0-0-89
+2025-08-23T09:01:55.000Z level=INFO k8s_event ns=prod pod=api-40ebdcad-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-81
+2025-08-23T09:02:01.000Z level=INFO k8s_event ns=prod pod=api-e691742d-6 reason=Created message="Created container api" node=ip-10-0-0-67
+2025-08-23T09:02:06.000Z level=INFO k8s_event ns=prod pod=api-92ff03f5-6 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-62
+2025-08-23T09:02:13.000Z level=INFO k8s_event ns=prod pod=api-2862a136-2 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-10
+2025-08-23T09:02:22.000Z level=INFO k8s_event ns=prod pod=api-7281596f-8 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-53
+2025-08-23T09:02:29.000Z level=WARN k8s_event ns=prod pod=api-dbd205a0-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-17
+2025-08-23T09:02:37.000Z level=INFO k8s_event ns=prod pod=api-987d25a8-8 reason=Created message="Created container api" node=ip-10-0-0-56
+2025-08-23T09:02:42.000Z level=WARN k8s_event ns=prod pod=api-5669fe8d-7 reason=Failed message="Liveness probe failed" node=ip-10-0-0-39
+2025-08-23T09:02:50.000Z level=INFO k8s_event ns=prod pod=api-3b2fe047-2 reason=Created message="Created container api" node=ip-10-0-0-59
+2025-08-23T09:02:58.000Z level=INFO k8s_event ns=prod pod=api-39bd1c9b-7 reason=Created message="Created container api" node=ip-10-0-0-89
+2025-08-23T09:03:05.000Z level=WARN k8s_event ns=prod pod=api-90e5b9d2-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-17
+2025-08-23T09:03:10.000Z level=INFO k8s_event ns=prod pod=api-f5b76843-9 reason=Created message="Created container api" node=ip-10-0-0-15
+2025-08-23T09:03:17.000Z level=INFO k8s_event ns=prod pod=api-7cfdf59a-2 reason=Created message="Created container api" node=ip-10-0-0-14
+2025-08-23T09:03:26.000Z level=WARN k8s_event ns=prod pod=api-96fbf156-5 reason=Failed message="Liveness probe failed" node=ip-10-0-0-52
+2025-08-23T09:03:30.000Z level=WARN k8s_event ns=prod pod=api-3c486621-4 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-91
+2025-08-23T09:03:40.000Z level=INFO k8s_event ns=prod pod=api-3da18da8-6 reason=Created message="Created container api" node=ip-10-0-0-50
+2025-08-23T09:03:45.000Z level=INFO k8s_event ns=prod pod=api-ae4e3604-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-89
+2025-08-23T09:03:53.000Z level=WARN k8s_event ns=prod pod=api-42c18546-7 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-79
+2025-08-23T09:04:00.000Z level=INFO k8s_event ns=prod pod=api-0c1ab28b-6 reason=Created message="Created container api" node=ip-10-0-0-68
+2025-08-23T09:04:08.000Z level=WARN k8s_event ns=prod pod=api-7751e5c9-9 reason=Failed message="Liveness probe failed" node=ip-10-0-0-66
+2025-08-23T09:04:13.000Z level=INFO k8s_event ns=prod pod=api-be43b193-7 reason=Created message="Created container api" node=ip-10-0-0-62
+2025-08-23T09:04:20.000Z level=INFO k8s_event ns=prod pod=api-c34d33c0-3 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-33
+2025-08-23T09:04:27.000Z level=WARN k8s_event ns=prod pod=api-c6c860b3-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-64
+2025-08-23T09:04:36.000Z level=INFO k8s_event ns=prod pod=api-a018eeac-7 reason=Created message="Created container api" node=ip-10-0-0-80
+2025-08-23T09:04:42.000Z level=INFO k8s_event ns=prod pod=api-cd5e12ad-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-51
+2025-08-23T09:04:48.000Z level=INFO k8s_event ns=prod pod=api-a98b178c-1 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-98
+2025-08-23T09:04:54.000Z level=INFO k8s_event ns=prod pod=api-30c11057-2 reason=Created message="Created container api" node=ip-10-0-0-13
+2025-08-23T09:05:03.000Z level=WARN k8s_event ns=prod pod=api-447c3068-6 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-30
+2025-08-23T09:05:09.000Z level=INFO k8s_event ns=prod pod=api-e2245fdc-5 reason=Created message="Created container api" node=ip-10-0-0-30
+2025-08-23T09:05:18.000Z level=INFO k8s_event ns=prod pod=api-1ea31f0b-7 reason=Created message="Created container api" node=ip-10-0-0-17
+2025-08-23T09:05:24.000Z level=WARN k8s_event ns=prod pod=api-5a7adf95-8 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-13
+2025-08-23T09:05:31.000Z level=WARN k8s_event ns=prod pod=api-1b8735c8-9 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-56
+2025-08-23T09:05:39.000Z level=INFO k8s_event ns=prod pod=api-b7114468-5 reason=Created message="Created container api" node=ip-10-0-0-28
+2025-08-23T09:05:45.000Z level=INFO k8s_event ns=prod pod=api-9fe88470-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-41
+2025-08-23T09:05:52.000Z level=WARN k8s_event ns=prod pod=api-dfefbbee-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-62
+2025-08-23T09:05:58.000Z level=WARN k8s_event ns=prod pod=api-0d3757de-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-42
+2025-08-23T09:06:07.000Z level=WARN k8s_event ns=prod pod=api-9b20147e-4 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-35
+2025-08-23T09:06:13.000Z level=INFO k8s_event ns=prod pod=api-deaf5b41-2 reason=Created message="Created container api" node=ip-10-0-0-35
+2025-08-23T09:06:21.000Z level=WARN k8s_event ns=prod pod=api-b4503b0f-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-66
+2025-08-23T09:06:25.000Z level=INFO k8s_event ns=prod pod=api-80d19c79-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-32
+2025-08-23T09:06:34.000Z level=WARN k8s_event ns=prod pod=api-5585f571-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-51
+2025-08-23T09:06:39.000Z level=INFO k8s_event ns=prod pod=api-597f7183-9 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-84
+2025-08-23T09:06:48.000Z level=INFO k8s_event ns=prod pod=api-50465df7-4 reason=Created message="Created container api" node=ip-10-0-0-78
+2025-08-23T09:06:55.000Z level=INFO k8s_event ns=prod pod=api-dc85c9bb-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-79
+2025-08-23T09:07:00.000Z level=WARN k8s_event ns=prod pod=api-5226eb3a-4 reason=Failed message="Liveness probe failed" node=ip-10-0-0-96
+2025-08-23T09:07:08.000Z level=WARN k8s_event ns=prod pod=api-804a90d9-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-48
+2025-08-23T09:07:16.000Z level=INFO k8s_event ns=prod pod=api-df31eaa9-1 reason=Created message="Created container api" node=ip-10-0-0-92
+2025-08-23T09:07:21.000Z level=INFO k8s_event ns=prod pod=api-5de5dd80-1 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-27
+2025-08-23T09:07:29.000Z level=INFO k8s_event ns=prod pod=api-0c5f3e6b-4 reason=Created message="Created container api" node=ip-10-0-0-23
+2025-08-23T09:07:38.000Z level=INFO k8s_event ns=prod pod=api-bdba6870-8 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-91
+2025-08-23T09:07:42.000Z level=WARN k8s_event ns=prod pod=api-b7c40e81-6 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-90
+2025-08-23T09:07:49.000Z level=WARN k8s_event ns=prod pod=api-9e4603f1-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-39
+2025-08-23T09:07:58.000Z level=WARN k8s_event ns=prod pod=api-db0aef5f-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-51
+2025-08-23T09:08:03.000Z level=WARN k8s_event ns=prod pod=api-a2af497f-9 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-14
+2025-08-23T09:08:11.000Z level=INFO k8s_event ns=prod pod=api-791aea56-3 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-23
+2025-08-23T09:08:17.000Z level=WARN k8s_event ns=prod pod=api-beda5cd4-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-87
+2025-08-23T09:08:24.000Z level=INFO k8s_event ns=prod pod=api-bf2a91fb-4 reason=Created message="Created container api" node=ip-10-0-0-12
+2025-08-23T09:08:34.000Z level=INFO k8s_event ns=prod pod=api-decccde4-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-81
+2025-08-23T09:08:41.000Z level=WARN k8s_event ns=prod pod=api-9c0f90ac-4 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-45
+2025-08-23T09:08:46.000Z level=INFO k8s_event ns=prod pod=api-c25b360c-6 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-30
+2025-08-23T09:08:53.000Z level=INFO k8s_event ns=prod pod=api-de2b0409-3 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-49
+2025-08-23T09:09:02.000Z level=WARN k8s_event ns=prod pod=api-417f6de4-4 reason=Failed message="Liveness probe failed" node=ip-10-0-0-48
+2025-08-23T09:09:07.000Z level=WARN k8s_event ns=prod pod=api-4d3a3872-4 reason=Failed message="Liveness probe failed" node=ip-10-0-0-29
+2025-08-23T09:09:15.000Z level=WARN k8s_event ns=prod pod=api-191a1769-7 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-27
+2025-08-23T09:09:21.000Z level=WARN k8s_event ns=prod pod=api-7c97a508-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-95
+2025-08-23T09:09:27.000Z level=INFO k8s_event ns=prod pod=api-874b333e-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-95
+2025-08-23T09:09:34.000Z level=INFO k8s_event ns=prod pod=api-62b04a34-9 reason=Created message="Created container api" node=ip-10-0-0-82
+2025-08-23T09:09:44.000Z level=WARN k8s_event ns=prod pod=api-03f0900e-5 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-77
+2025-08-23T09:09:50.000Z level=INFO k8s_event ns=prod pod=api-f2a76b90-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-60
+2025-08-23T09:09:55.000Z level=WARN k8s_event ns=prod pod=api-385d1500-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-69
+2025-08-23T09:10:03.000Z level=WARN k8s_event ns=prod pod=api-46c3d1af-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-36
+2025-08-23T09:10:11.000Z level=INFO k8s_event ns=prod pod=api-80f78f18-8 reason=Created message="Created container api" node=ip-10-0-0-82
+2025-08-23T09:10:19.000Z level=WARN k8s_event ns=prod pod=api-21b4d21a-7 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-65
+2025-08-23T09:10:23.000Z level=INFO k8s_event ns=prod pod=api-8bcbb703-5 reason=Created message="Created container api" node=ip-10-0-0-64
+2025-08-23T09:10:32.000Z level=WARN k8s_event ns=prod pod=api-a179cbf1-4 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-65
+2025-08-23T09:10:39.000Z level=WARN k8s_event ns=prod pod=api-b61ecf38-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-79
+2025-08-23T09:10:46.000Z level=WARN k8s_event ns=prod pod=api-584e4445-2 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-66
+2025-08-23T09:10:54.000Z level=WARN k8s_event ns=prod pod=api-bbdf813c-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-58
+2025-08-23T09:11:01.000Z level=WARN k8s_event ns=prod pod=api-ec294bbc-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-50
+2025-08-23T09:11:07.000Z level=WARN k8s_event ns=prod pod=api-c4321e80-4 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-72
+2025-08-23T09:11:12.000Z level=INFO k8s_event ns=prod pod=api-61776767-4 reason=Created message="Created container api" node=ip-10-0-0-77
+2025-08-23T09:11:22.000Z level=INFO k8s_event ns=prod pod=api-a078281b-9 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-33
+2025-08-23T09:11:28.000Z level=INFO k8s_event ns=prod pod=api-b286b9f2-7 reason=Created message="Created container api" node=ip-10-0-0-29
+2025-08-23T09:11:33.000Z level=WARN k8s_event ns=prod pod=api-794c8e7d-5 reason=Failed message="Liveness probe failed" node=ip-10-0-0-67
+2025-08-23T09:11:42.000Z level=WARN k8s_event ns=prod pod=api-67ddcdd4-7 reason=Failed message="Liveness probe failed" node=ip-10-0-0-58
+2025-08-23T09:11:50.000Z level=WARN k8s_event ns=prod pod=api-2d6ad621-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-52
+2025-08-23T09:11:55.000Z level=INFO k8s_event ns=prod pod=api-96b57ec8-9 reason=Created message="Created container api" node=ip-10-0-0-92
+2025-08-23T09:12:04.000Z level=WARN k8s_event ns=prod pod=api-79decae2-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-35
+2025-08-23T09:12:10.000Z level=WARN k8s_event ns=prod pod=api-67f54fdf-9 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-27
+2025-08-23T09:12:16.000Z level=WARN k8s_event ns=prod pod=api-14d0f338-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-48
+2025-08-23T09:12:25.000Z level=INFO k8s_event ns=prod pod=api-1ec0903d-2 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-45
+2025-08-23T09:12:29.000Z level=WARN k8s_event ns=prod pod=api-462c8566-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-52
+2025-08-23T09:12:37.000Z level=WARN k8s_event ns=prod pod=api-1a786655-3 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-81
+2025-08-23T09:12:43.000Z level=WARN k8s_event ns=prod pod=api-7ee666f5-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-84
+2025-08-23T09:12:52.000Z level=WARN k8s_event ns=prod pod=api-2f06fc3a-4 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-55
+2025-08-23T09:12:59.000Z level=WARN k8s_event ns=prod pod=api-e9d3cf4b-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-30
+2025-08-23T09:13:05.000Z level=WARN k8s_event ns=prod pod=api-2d88fb06-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-96
+2025-08-23T09:13:12.000Z level=WARN k8s_event ns=prod pod=api-a5cd6616-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-73
+2025-08-23T09:13:21.000Z level=WARN k8s_event ns=prod pod=api-e80c0c20-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-18
+2025-08-23T09:13:25.000Z level=WARN k8s_event ns=prod pod=api-89758206-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-95
+2025-08-23T09:13:33.000Z level=WARN k8s_event ns=prod pod=api-5828de5b-9 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-93
+2025-08-23T09:13:40.000Z level=WARN k8s_event ns=prod pod=api-4428b215-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-94
+2025-08-23T09:13:47.000Z level=INFO k8s_event ns=prod pod=api-f9a94279-3 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-98
+2025-08-23T09:13:54.000Z level=INFO k8s_event ns=prod pod=api-4de2d243-9 reason=Created message="Created container api" node=ip-10-0-0-27
+2025-08-23T09:14:01.000Z level=WARN k8s_event ns=prod pod=api-839f4e48-3 reason=Failed message="Liveness probe failed" node=ip-10-0-0-70
+2025-08-23T09:14:07.000Z level=WARN k8s_event ns=prod pod=api-50ad6812-7 reason=Failed message="Liveness probe failed" node=ip-10-0-0-10
+2025-08-23T09:14:16.000Z level=INFO k8s_event ns=prod pod=api-cd47f8c2-3 reason=Created message="Created container api" node=ip-10-0-0-46
+2025-08-23T09:14:22.000Z level=INFO k8s_event ns=prod pod=api-6a3a36f5-5 reason=Created message="Created container api" node=ip-10-0-0-68
+2025-08-23T09:14:30.000Z level=WARN k8s_event ns=prod pod=api-dc264ce4-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-26
+2025-08-23T09:14:35.000Z level=WARN k8s_event ns=prod pod=api-9b28edf8-9 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-33
+2025-08-23T09:14:43.000Z level=WARN k8s_event ns=prod pod=api-66d5ae3e-4 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-21
+2025-08-23T09:14:50.000Z level=WARN k8s_event ns=prod pod=api-9f8d3eae-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-50
+2025-08-23T09:14:58.000Z level=WARN k8s_event ns=prod pod=api-ffdcd414-5 reason=Failed message="Liveness probe failed" node=ip-10-0-0-41
+2025-08-23T09:15:04.000Z level=WARN k8s_event ns=prod pod=api-ffa1f5c4-8 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-47
+2025-08-23T09:15:12.000Z level=INFO k8s_event ns=prod pod=api-c877aa10-8 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-13
+2025-08-23T09:15:20.000Z level=WARN k8s_event ns=prod pod=api-b665c183-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-66
+2025-08-23T09:15:24.000Z level=INFO k8s_event ns=prod pod=api-523a0a0d-3 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-33
+2025-08-23T09:15:32.000Z level=WARN k8s_event ns=prod pod=api-d6d42df7-7 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-25
+2025-08-23T09:15:38.000Z level=WARN k8s_event ns=prod pod=api-9b8c8c5c-7 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-48
+2025-08-23T09:15:47.000Z level=WARN k8s_event ns=prod pod=api-f31b0a88-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-52
+2025-08-23T09:15:55.000Z level=WARN k8s_event ns=prod pod=api-fb9f8ae0-6 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-58
+2025-08-23T09:16:00.000Z level=INFO k8s_event ns=prod pod=api-3c39d197-9 reason=Created message="Created container api" node=ip-10-0-0-38
+2025-08-23T09:16:09.000Z level=WARN k8s_event ns=prod pod=api-23159b90-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-58
+2025-08-23T09:16:14.000Z level=WARN k8s_event ns=prod pod=api-e0cd1756-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-88
+2025-08-23T09:16:21.000Z level=INFO k8s_event ns=prod pod=api-4b2411ef-7 reason=Created message="Created container api" node=ip-10-0-0-62
+2025-08-23T09:16:29.000Z level=INFO k8s_event ns=prod pod=api-bb9ede10-7 reason=Created message="Created container api" node=ip-10-0-0-80
+2025-08-23T09:16:35.000Z level=WARN k8s_event ns=prod pod=api-eea6e395-4 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-31
+2025-08-23T09:16:41.000Z level=INFO k8s_event ns=prod pod=api-a04584d1-9 reason=Created message="Created container api" node=ip-10-0-0-60
+2025-08-23T09:16:50.000Z level=WARN k8s_event ns=prod pod=api-2fe826c3-4 reason=Failed message="Liveness probe failed" node=ip-10-0-0-55
+2025-08-23T09:16:55.000Z level=WARN k8s_event ns=prod pod=api-8f7ac6f1-3 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-52
+2025-08-23T09:17:02.000Z level=WARN k8s_event ns=prod pod=api-8fbf0886-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-50
+2025-08-23T09:17:10.000Z level=INFO k8s_event ns=prod pod=api-c9748b6d-5 reason=Created message="Created container api" node=ip-10-0-0-17
+2025-08-23T09:17:18.000Z level=INFO k8s_event ns=prod pod=api-6c1e3fcd-4 reason=Created message="Created container api" node=ip-10-0-0-45
+2025-08-23T09:17:25.000Z level=WARN k8s_event ns=prod pod=api-4a84872e-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-22
+2025-08-23T09:17:30.000Z level=WARN k8s_event ns=prod pod=api-3b662bd5-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-87
+2025-08-23T09:17:40.000Z level=INFO k8s_event ns=prod pod=api-2d0f8c83-4 reason=Created message="Created container api" node=ip-10-0-0-17
+2025-08-23T09:17:45.000Z level=WARN k8s_event ns=prod pod=api-9eeaf2cf-9 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-23
+2025-08-23T09:17:54.000Z level=INFO k8s_event ns=prod pod=api-bf4e82fc-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-45
+2025-08-23T09:18:00.000Z level=INFO k8s_event ns=prod pod=api-9e674661-6 reason=Created message="Created container api" node=ip-10-0-0-25
+2025-08-23T09:18:06.000Z level=INFO k8s_event ns=prod pod=api-1365febf-6 reason=Created message="Created container api" node=ip-10-0-0-48
+2025-08-23T09:18:13.000Z level=INFO k8s_event ns=prod pod=api-3e130323-4 reason=Created message="Created container api" node=ip-10-0-0-63
+2025-08-23T09:18:20.000Z level=WARN k8s_event ns=prod pod=api-aae8e6a0-9 reason=Failed message="Liveness probe failed" node=ip-10-0-0-16
+2025-08-23T09:18:28.000Z level=WARN k8s_event ns=prod pod=api-2c4f6465-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-33
+2025-08-23T09:18:34.000Z level=INFO k8s_event ns=prod pod=api-729fe56c-2 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-32
+2025-08-23T09:18:43.000Z level=WARN k8s_event ns=prod pod=api-2b9b989b-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-62
+2025-08-23T09:18:49.000Z level=INFO k8s_event ns=prod pod=api-b5ffed80-7 reason=Created message="Created container api" node=ip-10-0-0-59
+2025-08-23T09:18:54.000Z level=WARN k8s_event ns=prod pod=api-8a277f38-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-37
+2025-08-23T09:19:04.000Z level=INFO k8s_event ns=prod pod=api-e7f0ede9-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-67
+2025-08-23T09:19:09.000Z level=WARN k8s_event ns=prod pod=api-819c790d-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-28
+2025-08-23T09:19:17.000Z level=INFO k8s_event ns=prod pod=api-03804e42-8 reason=Created message="Created container api" node=ip-10-0-0-43
+2025-08-23T09:19:22.000Z level=INFO k8s_event ns=prod pod=api-214df385-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-68
+2025-08-23T09:19:32.000Z level=WARN k8s_event ns=prod pod=api-fe4ac0d8-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-64
+2025-08-23T09:19:37.000Z level=WARN k8s_event ns=prod pod=api-0cb5877b-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-40
+2025-08-23T09:19:46.000Z level=WARN k8s_event ns=prod pod=api-e5515d3f-8 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-11
+2025-08-23T09:19:50.000Z level=WARN k8s_event ns=prod pod=api-9365dad0-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-23
+2025-08-23T09:19:59.000Z level=INFO k8s_event ns=prod pod=api-ebd679b5-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-25
+2025-08-23T09:20:05.000Z level=WARN k8s_event ns=prod pod=api-8cb196c6-8 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-66
+2025-08-23T09:20:13.000Z level=INFO k8s_event ns=prod pod=api-fa7d876c-5 reason=Created message="Created container api" node=ip-10-0-0-83
+2025-08-23T09:20:19.000Z level=WARN k8s_event ns=prod pod=api-30dce553-7 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-33
+2025-08-23T09:20:25.000Z level=WARN k8s_event ns=prod pod=api-0b92e809-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-51
+2025-08-23T09:20:33.000Z level=INFO k8s_event ns=prod pod=api-e18f4619-9 reason=Created message="Created container api" node=ip-10-0-0-93
+2025-08-23T09:20:39.000Z level=INFO k8s_event ns=prod pod=api-96a500a5-1 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-97
+2025-08-23T09:20:49.000Z level=WARN k8s_event ns=prod pod=api-d67661b0-6 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-35
+2025-08-23T09:20:56.000Z level=WARN k8s_event ns=prod pod=api-a1a5d23c-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-69
+2025-08-23T09:21:03.000Z level=INFO k8s_event ns=prod pod=api-6a40df24-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-41
+2025-08-23T09:21:07.000Z level=WARN k8s_event ns=prod pod=api-e257f6db-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-85
+2025-08-23T09:21:17.000Z level=WARN k8s_event ns=prod pod=api-00ee56ae-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-15
+2025-08-23T09:21:22.000Z level=INFO k8s_event ns=prod pod=api-8f3eb789-6 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-25
+2025-08-23T09:21:28.000Z level=INFO k8s_event ns=prod pod=api-1b83badf-2 reason=Created message="Created container api" node=ip-10-0-0-40
+2025-08-23T09:21:36.000Z level=WARN k8s_event ns=prod pod=api-9ec19cbb-6 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-80
+2025-08-23T09:21:45.000Z level=INFO k8s_event ns=prod pod=api-57f5db19-6 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-59
+2025-08-23T09:21:49.000Z level=WARN k8s_event ns=prod pod=api-baed0ec8-5 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-98
+2025-08-23T09:21:58.000Z level=WARN k8s_event ns=prod pod=api-306b11f7-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-28
+2025-08-23T09:22:03.000Z level=WARN k8s_event ns=prod pod=api-d036368a-2 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-18
+2025-08-23T09:22:13.000Z level=WARN k8s_event ns=prod pod=api-d650d9e3-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-79
+2025-08-23T09:22:18.000Z level=WARN k8s_event ns=prod pod=api-18da28b3-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-13
+2025-08-23T09:22:25.000Z level=INFO k8s_event ns=prod pod=api-147257ab-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-97
+2025-08-23T09:22:33.000Z level=WARN k8s_event ns=prod pod=api-b91f4f5c-9 reason=Failed message="Liveness probe failed" node=ip-10-0-0-47
+2025-08-23T09:22:40.000Z level=WARN k8s_event ns=prod pod=api-3c7b17ff-9 reason=Failed message="Liveness probe failed" node=ip-10-0-0-42
+2025-08-23T09:22:46.000Z level=INFO k8s_event ns=prod pod=api-f52409d2-7 reason=Created message="Created container api" node=ip-10-0-0-37
+2025-08-23T09:22:52.000Z level=WARN k8s_event ns=prod pod=api-c09c07ea-5 reason=Failed message="Liveness probe failed" node=ip-10-0-0-92
+2025-08-23T09:23:02.000Z level=WARN k8s_event ns=prod pod=api-94c58059-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-22
+2025-08-23T09:23:06.000Z level=WARN k8s_event ns=prod pod=api-444d2498-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-88
+2025-08-23T09:23:13.000Z level=INFO k8s_event ns=prod pod=api-c731fb2d-9 reason=Created message="Created container api" node=ip-10-0-0-97
+2025-08-23T09:23:20.000Z level=WARN k8s_event ns=prod pod=api-cf092f51-2 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-31
+2025-08-23T09:23:29.000Z level=INFO k8s_event ns=prod pod=api-29020c98-9 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-97
+2025-08-23T09:23:37.000Z level=WARN k8s_event ns=prod pod=api-0c3d1859-8 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-17
+2025-08-23T09:23:44.000Z level=WARN k8s_event ns=prod pod=api-fc5ac4a0-5 reason=Failed message="Liveness probe failed" node=ip-10-0-0-67
+2025-08-23T09:23:48.000Z level=WARN k8s_event ns=prod pod=api-577745d3-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-85
+2025-08-23T09:23:55.000Z level=WARN k8s_event ns=prod pod=api-a9798d8f-4 reason=Failed message="Liveness probe failed" node=ip-10-0-0-15
+2025-08-23T09:24:02.000Z level=WARN k8s_event ns=prod pod=api-ea24fd50-6 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-26
+2025-08-23T09:24:09.000Z level=INFO k8s_event ns=prod pod=api-1bb8ef60-8 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-81
+2025-08-23T09:24:18.000Z level=WARN k8s_event ns=prod pod=api-a61c8621-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-53
+2025-08-23T09:24:26.000Z level=WARN k8s_event ns=prod pod=api-3218ed99-9 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-12
+2025-08-23T09:24:31.000Z level=WARN k8s_event ns=prod pod=api-5ffb57e9-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-49
+2025-08-23T09:24:38.000Z level=WARN k8s_event ns=prod pod=api-6bed0df6-9 reason=Failed message="Liveness probe failed" node=ip-10-0-0-77
+2025-08-23T09:24:46.000Z level=WARN k8s_event ns=prod pod=api-fa75461f-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-35
+2025-08-23T09:24:54.000Z level=WARN k8s_event ns=prod pod=api-ec3bf48a-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-52
+2025-08-23T09:25:00.000Z level=WARN k8s_event ns=prod pod=api-73d3e97e-8 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-42
+2025-08-23T09:25:06.000Z level=INFO k8s_event ns=prod pod=api-d8d63bd0-2 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-83
+2025-08-23T09:25:12.000Z level=WARN k8s_event ns=prod pod=api-af1dc244-7 reason=Failed message="Liveness probe failed" node=ip-10-0-0-28
+2025-08-23T09:25:20.000Z level=WARN k8s_event ns=prod pod=api-b9f09b7c-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-46
+2025-08-23T09:25:29.000Z level=WARN k8s_event ns=prod pod=api-4ec01922-5 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-22
+2025-08-23T09:25:36.000Z level=WARN k8s_event ns=prod pod=api-ec98657c-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-40
+2025-08-23T09:25:41.000Z level=WARN k8s_event ns=prod pod=api-2d8e1a96-4 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-90
+2025-08-23T09:25:49.000Z level=WARN k8s_event ns=prod pod=api-14e1a549-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-64
+2025-08-23T09:25:57.000Z level=WARN k8s_event ns=prod pod=api-b8f02e0a-4 reason=Failed message="Liveness probe failed" node=ip-10-0-0-29
+2025-08-23T09:26:01.000Z level=WARN k8s_event ns=prod pod=api-8459c511-9 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-57
+2025-08-23T09:26:10.000Z level=INFO k8s_event ns=prod pod=api-d94862e8-1 reason=Created message="Created container api" node=ip-10-0-0-36
+2025-08-23T09:26:16.000Z level=WARN k8s_event ns=prod pod=api-4d0840fc-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-56
+2025-08-23T09:26:25.000Z level=WARN k8s_event ns=prod pod=api-0135ec4b-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-22
+2025-08-23T09:26:32.000Z level=INFO k8s_event ns=prod pod=api-88598fdc-2 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-10
+2025-08-23T09:26:38.000Z level=WARN k8s_event ns=prod pod=api-0d4b6f14-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-59
+2025-08-23T09:26:45.000Z level=WARN k8s_event ns=prod pod=api-cb3d7f82-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-71
+2025-08-23T09:26:51.000Z level=WARN k8s_event ns=prod pod=api-1205ee70-7 reason=Failed message="Liveness probe failed" node=ip-10-0-0-53
+2025-08-23T09:27:00.000Z level=INFO k8s_event ns=prod pod=api-a96c77b0-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-56
+2025-08-23T09:27:04.000Z level=WARN k8s_event ns=prod pod=api-0951d286-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-49
+2025-08-23T09:27:13.000Z level=INFO k8s_event ns=prod pod=api-dd8542e6-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-22
+2025-08-23T09:27:18.000Z level=INFO k8s_event ns=prod pod=api-f968bf22-3 reason=Created message="Created container api" node=ip-10-0-0-38
+2025-08-23T09:27:26.000Z level=WARN k8s_event ns=prod pod=api-a82c4777-8 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-12
+2025-08-23T09:27:33.000Z level=INFO k8s_event ns=prod pod=api-39fbc97a-4 reason=Created message="Created container api" node=ip-10-0-0-95
+2025-08-23T09:27:42.000Z level=WARN k8s_event ns=prod pod=api-8be4c3d1-3 reason=Failed message="Liveness probe failed" node=ip-10-0-0-49
+2025-08-23T09:27:47.000Z level=WARN k8s_event ns=prod pod=api-6ab78e8d-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-31
+2025-08-23T09:27:56.000Z level=WARN k8s_event ns=prod pod=api-46780a2b-9 reason=Failed message="Liveness probe failed" node=ip-10-0-0-47
+2025-08-23T09:28:03.000Z level=INFO k8s_event ns=prod pod=api-8a9cedd1-2 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-55
+2025-08-23T09:28:09.000Z level=WARN k8s_event ns=prod pod=api-b50ed624-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-74
+2025-08-23T09:28:17.000Z level=WARN k8s_event ns=prod pod=api-772de64c-5 reason=Failed message="Liveness probe failed" node=ip-10-0-0-66
+2025-08-23T09:28:22.000Z level=WARN k8s_event ns=prod pod=api-e222321b-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-69
+2025-08-23T09:28:29.000Z level=WARN k8s_event ns=prod pod=api-94950b30-4 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-54
+2025-08-23T09:28:35.000Z level=WARN k8s_event ns=prod pod=api-357cb6f5-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-80
+2025-08-23T09:28:43.000Z level=INFO k8s_event ns=prod pod=api-53ec6627-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-70
+2025-08-23T09:28:51.000Z level=WARN k8s_event ns=prod pod=api-6a1db9a1-6 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-10
+2025-08-23T09:28:57.000Z level=WARN k8s_event ns=prod pod=api-7cbb8689-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-81
+2025-08-23T09:29:03.000Z level=INFO k8s_event ns=prod pod=api-539f5c41-8 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-34
+2025-08-23T09:29:10.000Z level=WARN k8s_event ns=prod pod=api-06cc2448-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-82
+2025-08-23T09:29:19.000Z level=INFO k8s_event ns=prod pod=api-c43b3bea-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-75
+2025-08-23T09:29:24.000Z level=WARN k8s_event ns=prod pod=api-8507ff2d-3 reason=Failed message="Liveness probe failed" node=ip-10-0-0-79
+2025-08-23T09:29:34.000Z level=INFO k8s_event ns=prod pod=api-a5d50fb3-8 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-76
+2025-08-23T09:29:40.000Z level=WARN k8s_event ns=prod pod=api-45719153-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-60
+2025-08-23T09:29:45.000Z level=WARN k8s_event ns=prod pod=api-e9d39d53-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-63
+2025-08-23T09:29:54.000Z level=WARN k8s_event ns=prod pod=api-68e002df-3 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-95
+2025-08-23T09:29:59.000Z level=WARN k8s_event ns=prod pod=api-64dc915e-4 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-26
+2025-08-23T09:30:09.000Z level=WARN k8s_event ns=prod pod=api-081c435d-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-50
+2025-08-23T09:30:15.000Z level=WARN k8s_event ns=prod pod=api-53b65608-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-58
+2025-08-23T09:30:21.000Z level=WARN k8s_event ns=prod pod=api-9a0425ea-9 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-94
+2025-08-23T09:30:29.000Z level=WARN k8s_event ns=prod pod=api-c15a9635-9 reason=Failed message="Liveness probe failed" node=ip-10-0-0-41
+2025-08-23T09:30:37.000Z level=WARN k8s_event ns=prod pod=api-c6f2ef26-7 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-45
+2025-08-23T09:30:43.000Z level=WARN k8s_event ns=prod pod=api-40c0a441-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-54
+2025-08-23T09:30:48.000Z level=WARN k8s_event ns=prod pod=api-5fa6a093-9 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-82
+2025-08-23T09:30:57.000Z level=INFO k8s_event ns=prod pod=api-a01e6a3a-9 reason=Created message="Created container api" node=ip-10-0-0-72
+2025-08-23T09:31:03.000Z level=WARN k8s_event ns=prod pod=api-4072414d-4 reason=Failed message="Liveness probe failed" node=ip-10-0-0-58
+2025-08-23T09:31:11.000Z level=WARN k8s_event ns=prod pod=api-50f5d2b1-4 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-29
+2025-08-23T09:31:17.000Z level=WARN k8s_event ns=prod pod=api-89ac441d-4 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-28
+2025-08-23T09:31:23.000Z level=INFO k8s_event ns=prod pod=api-f6a8a2c7-6 reason=Created message="Created container api" node=ip-10-0-0-13
+2025-08-23T09:31:32.000Z level=WARN k8s_event ns=prod pod=api-26ce3dfd-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-10
+2025-08-23T09:31:37.000Z level=WARN k8s_event ns=prod pod=api-d25b5aa6-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-36
+2025-08-23T09:31:45.000Z level=WARN k8s_event ns=prod pod=api-dbd4f168-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-71
+2025-08-23T09:31:53.000Z level=WARN k8s_event ns=prod pod=api-476c0594-6 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-25
+2025-08-23T09:31:59.000Z level=WARN k8s_event ns=prod pod=api-53bbca01-7 reason=Failed message="Liveness probe failed" node=ip-10-0-0-26
+2025-08-23T09:32:05.000Z level=INFO k8s_event ns=prod pod=api-4426690d-9 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-71
+2025-08-23T09:32:12.000Z level=WARN k8s_event ns=prod pod=api-146a65cb-7 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-99
+2025-08-23T09:32:21.000Z level=WARN k8s_event ns=prod pod=api-1b74f8b8-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-96
+2025-08-23T09:32:29.000Z level=WARN k8s_event ns=prod pod=api-1e5230aa-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-79
+2025-08-23T09:32:35.000Z level=WARN k8s_event ns=prod pod=api-57b29303-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-81
+2025-08-23T09:32:43.000Z level=INFO k8s_event ns=prod pod=api-968fc665-7 reason=Created message="Created container api" node=ip-10-0-0-19
+2025-08-23T09:32:48.000Z level=WARN k8s_event ns=prod pod=api-c0d00ef2-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-28
+2025-08-23T09:32:57.000Z level=INFO k8s_event ns=prod pod=api-5362ad46-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-60
+2025-08-23T09:33:02.000Z level=WARN k8s_event ns=prod pod=api-030a4133-2 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-65
+2025-08-23T09:33:08.000Z level=INFO k8s_event ns=prod pod=api-8658c29f-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-72
+2025-08-23T09:33:16.000Z level=WARN k8s_event ns=prod pod=api-4e201eec-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-33
+2025-08-23T09:33:23.000Z level=WARN k8s_event ns=prod pod=api-e64db9e1-6 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-22
+2025-08-23T09:33:32.000Z level=INFO k8s_event ns=prod pod=api-b8f5a9b8-7 reason=Created message="Created container api" node=ip-10-0-0-87
+2025-08-23T09:33:39.000Z level=INFO k8s_event ns=prod pod=api-4f20db78-7 reason=Created message="Created container api" node=ip-10-0-0-24
+2025-08-23T09:33:46.000Z level=INFO k8s_event ns=prod pod=api-26a5a494-9 reason=Created message="Created container api" node=ip-10-0-0-21
+2025-08-23T09:33:53.000Z level=WARN k8s_event ns=prod pod=api-c22ac3ae-1 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-64
+2025-08-23T09:33:59.000Z level=INFO k8s_event ns=prod pod=api-eda50347-8 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-28
+2025-08-23T09:34:05.000Z level=WARN k8s_event ns=prod pod=api-7f893c0e-3 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-76
+2025-08-23T09:34:14.000Z level=WARN k8s_event ns=prod pod=api-6ba1303a-3 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-94
+2025-08-23T09:34:21.000Z level=WARN k8s_event ns=prod pod=api-550e5e6a-6 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-18
+2025-08-23T09:34:28.000Z level=WARN k8s_event ns=prod pod=api-03cecb6a-9 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-28
+2025-08-23T09:34:35.000Z level=INFO k8s_event ns=prod pod=api-fa07b0c7-8 reason=Created message="Created container api" node=ip-10-0-0-52
+2025-08-23T09:34:41.000Z level=INFO k8s_event ns=prod pod=api-17449d0d-9 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-50
+2025-08-23T09:34:48.000Z level=WARN k8s_event ns=prod pod=api-983986e8-9 reason=Failed message="Liveness probe failed" node=ip-10-0-0-70
+2025-08-23T09:34:53.000Z level=INFO k8s_event ns=prod pod=api-52f38994-2 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-43
+2025-08-23T09:35:02.000Z level=WARN k8s_event ns=prod pod=api-1e03a6e8-6 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-16
+2025-08-23T09:35:10.000Z level=WARN k8s_event ns=prod pod=api-475d01e9-2 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-92
+2025-08-23T09:35:15.000Z level=INFO k8s_event ns=prod pod=api-12315a28-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-97
+2025-08-23T09:35:23.000Z level=INFO k8s_event ns=prod pod=api-bd8fa46a-8 reason=Created message="Created container api" node=ip-10-0-0-85
+2025-08-23T09:35:30.000Z level=WARN k8s_event ns=prod pod=api-33291f53-9 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-92
+2025-08-23T09:35:36.000Z level=WARN k8s_event ns=prod pod=api-e5f94671-5 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-57
+2025-08-23T09:35:45.000Z level=WARN k8s_event ns=prod pod=api-8c498065-6 reason=Failed message="Liveness probe failed" node=ip-10-0-0-93
+2025-08-23T09:35:50.000Z level=WARN k8s_event ns=prod pod=api-eaf546f2-5 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-54
+2025-08-23T09:35:59.000Z level=INFO k8s_event ns=prod pod=api-1439a50c-7 reason=Created message="Created container api" node=ip-10-0-0-78
+2025-08-23T09:36:05.000Z level=WARN k8s_event ns=prod pod=api-dfd8d71e-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-70
+2025-08-23T09:36:13.000Z level=WARN k8s_event ns=prod pod=api-9d6b79f9-9 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-62
+2025-08-23T09:36:20.000Z level=INFO k8s_event ns=prod pod=api-3793d004-5 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-21
+2025-08-23T09:36:26.000Z level=INFO k8s_event ns=prod pod=api-33f62240-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-59
+2025-08-23T09:36:31.000Z level=WARN k8s_event ns=prod pod=api-c9da4f13-5 reason=Failed message="Liveness probe failed" node=ip-10-0-0-95
+2025-08-23T09:36:41.000Z level=INFO k8s_event ns=prod pod=api-e03b4b9b-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-84
+2025-08-23T09:36:46.000Z level=WARN k8s_event ns=prod pod=api-fcf76ed1-8 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-77
+2025-08-23T09:36:52.000Z level=WARN k8s_event ns=prod pod=api-fa321be5-8 reason=Failed message="Liveness probe failed" node=ip-10-0-0-95
+2025-08-23T09:37:01.000Z level=WARN k8s_event ns=prod pod=api-a2e99365-6 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-76
+2025-08-23T09:37:08.000Z level=WARN k8s_event ns=prod pod=api-e58260f7-5 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-89
+2025-08-23T09:37:15.000Z level=WARN k8s_event ns=prod pod=api-5272bede-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-40
+2025-08-23T09:37:22.000Z level=WARN k8s_event ns=prod pod=api-eb09ab62-4 reason=Failed message="Liveness probe failed" node=ip-10-0-0-17
+2025-08-23T09:37:28.000Z level=WARN k8s_event ns=prod pod=api-0f0e600a-3 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-64
+2025-08-23T09:37:35.000Z level=INFO k8s_event ns=prod pod=api-cb5c44be-8 reason=Created message="Created container api" node=ip-10-0-0-64
+2025-08-23T09:37:42.000Z level=INFO k8s_event ns=prod pod=api-853a22d0-9 reason=Created message="Created container api" node=ip-10-0-0-18
+2025-08-23T09:37:49.000Z level=WARN k8s_event ns=prod pod=api-e4e1a94b-3 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-81
+2025-08-23T09:37:57.000Z level=WARN k8s_event ns=prod pod=api-c2250823-9 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-56
+2025-08-23T09:38:03.000Z level=WARN k8s_event ns=prod pod=api-e9f24e40-1 reason=Failed message="Liveness probe failed" node=ip-10-0-0-25
+2025-08-23T09:38:10.000Z level=INFO k8s_event ns=prod pod=api-6da8177b-6 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-77
+2025-08-23T09:38:16.000Z level=INFO k8s_event ns=prod pod=api-d6f3b8fd-5 reason=Created message="Created container api" node=ip-10-0-0-16
+2025-08-23T09:38:23.000Z level=WARN k8s_event ns=prod pod=api-2c752f42-5 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-87
+2025-08-23T09:38:33.000Z level=INFO k8s_event ns=prod pod=api-07395c88-9 reason=Created message="Created container api" node=ip-10-0-0-93
+2025-08-23T09:38:39.000Z level=WARN k8s_event ns=prod pod=api-8a851f7a-6 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-40
+2025-08-23T09:38:45.000Z level=INFO k8s_event ns=prod pod=api-fb6366ab-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-40
+2025-08-23T09:38:52.000Z level=INFO k8s_event ns=prod pod=api-c0c96a48-8 reason=Created message="Created container api" node=ip-10-0-0-85
+2025-08-23T09:39:01.000Z level=INFO k8s_event ns=prod pod=api-ca0474ad-7 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-20
+2025-08-23T09:39:08.000Z level=INFO k8s_event ns=prod pod=api-b45699c2-4 reason=Created message="Created container api" node=ip-10-0-0-92
+2025-08-23T09:39:13.000Z level=WARN k8s_event ns=prod pod=api-e8a0ea4b-2 reason=Failed message="Liveness probe failed" node=ip-10-0-0-89
+2025-08-23T09:39:20.000Z level=INFO k8s_event ns=prod pod=api-458c1054-6 reason=Created message="Created container api" node=ip-10-0-0-18
+2025-08-23T09:39:27.000Z level=INFO k8s_event ns=prod pod=api-ccb5d880-8 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-71
+2025-08-23T09:39:34.000Z level=WARN k8s_event ns=prod pod=api-bc67d210-7 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-53
+2025-08-23T09:39:42.000Z level=WARN k8s_event ns=prod pod=api-4645c136-7 reason=Failed message="Liveness probe failed" node=ip-10-0-0-23
+2025-08-23T09:39:49.000Z level=WARN k8s_event ns=prod pod=api-431c734d-6 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-46
+2025-08-23T09:39:54.000Z level=INFO k8s_event ns=prod pod=api-2ef6ea51-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-55
+2025-08-23T09:40:02.000Z level=WARN k8s_event ns=prod pod=api-11d03f5d-8 reason=BackOff message="Back-off restarting failed container" node=ip-10-0-0-98
+2025-08-23T09:40:10.000Z level=INFO k8s_event ns=prod pod=api-1b4780ac-8 reason=Created message="Created container api" node=ip-10-0-0-59
+2025-08-23T09:40:15.000Z level=INFO k8s_event ns=prod pod=api-59a00dd7-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-66
+2025-08-23T09:40:24.000Z level=WARN k8s_event ns=prod pod=api-a2f7d046-6 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-46
+2025-08-23T09:40:29.000Z level=INFO k8s_event ns=prod pod=api-17928192-4 reason=Pulled message="Successfully pulled image" node=ip-10-0-0-93
+2025-08-23T09:40:39.000Z level=WARN k8s_event ns=prod pod=api-1454337f-1 reason=OOMKilled message="Container killed due to OOM" node=ip-10-0-0-72
+2025-08-23T09:40:46.000Z level=WARN k8s_event ns=prod pod=api-e6b741ae-3 reason=Failed message="Liveness probe failed" node=ip-10-0-0-54
